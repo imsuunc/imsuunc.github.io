@@ -86,9 +86,8 @@ Các điều khoản này được điều chỉnh bởi pháp luật Việt Nam
 
 Nếu có câu hỏi về Điều Khoản Sử Dụng, vui lòng liên hệ:
 
-**Email:** iamsuunc@gmail.com  
-**Website:** https://imsuunc.github.io  
-**Trang hỗ trợ:** https://imsuunc.github.io/support.md
+**GitHub:** [GitHub Issues](https://github.com/imsuunc/imsuunc.github.io/issues)  
+**Trang hỗ trợ:** [support.md](support.md)
 
 ---
 

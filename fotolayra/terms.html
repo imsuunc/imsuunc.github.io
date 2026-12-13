@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="page_title">Điều Khoản Sử Dụng - Fotolayra</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #e4e4e7;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #1f1f2e;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #8b9cff;
+        }
+
+        h1 {
+            color: #8b9cff;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #8b9cff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        .update-date {
+            color: #a1a1aa;
+            font-style: italic;
+        }
+
+        .lang-toggle {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .lang-toggle button {
+            background: #2a2a3e;
+            color: #a1a1aa;
+            border: 1px solid #3f3f5a;
+            padding: 6px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.85em;
+            transition: all 0.2s;
+        }
+
+        .lang-toggle button.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-color: transparent;
+        }
+
+        h2 {
+            color: #8b9cff;
+            margin: 30px 0 15px 0;
+            font-size: 1.8em;
+            border-bottom: 2px solid #8b9cff;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #a78bfa;
+            margin: 20px 0 10px 0;
+            font-size: 1.3em;
+        }
+
+        p {
+            margin: 10px 0;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 10px 12px;
+            border-bottom: 1px solid #3f3f5a;
+            vertical-align: top;
+        }
+
+        th {
+            color: #8b9cff;
+            font-size: 0.95em;
+        }
+
+        td {
+            font-size: 0.95em;
+        }
+
+        .warning-box {
+            background: #4a3f00;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+
+        .info-section {
+            background: #2a2a3e;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 4px solid #8b9cff;
+        }
+
+        .contact-info {
+            background: #2a2a3e;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .contact-info a {
+            color: #8b9cff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #3f3f5a;
+            color: #a1a1aa;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            table, thead, tbody, th, td, tr {
+                display: block;
+            }
+
+            th {
+                border-bottom: none;
+                padding-bottom: 0;
+            }
+
+            td {
+                padding-top: 4px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link" data-i18n="back_link">← Quay lại trang Fotolayra</a>
+
+        <header>
+            <h1 data-i18n="page_h1">📋 Điều Khoản Sử Dụng</h1>
+            <p data-i18n="page_subtitle">Fotolayra - Sửa Ảnh Theo Lớp</p>
+            <p class="update-date" data-i18n="update_date">Cập nhật lần cuối: 21/11/2026</p>
+            <div class="lang-toggle">
+                <button type="button" id="btn-vi" onclick="setLang('vi')">VI</button>
+                <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+            </div>
+        </header>
+
+        <section>
+            <h2 data-i18n="s1_h2">1. Chấp Nhận Điều Khoản</h2>
+            <p data-i18n-html="s1_p">Bằng việc tải xuống, cài đặt và sử dụng ứng dụng <strong>Fotolayra</strong> ("Ứng dụng") trên iOS/iPadOS hoặc Android, bạn đồng ý tuân thủ các điều khoản và điều kiện được nêu trong tài liệu này. Nếu bạn không đồng ý, vui lòng không sử dụng ứng dụng.</p>
+        </section>
+
+        <section>
+            <h2 data-i18n="s2_h2">2. Giấy Phép Sử Dụng</h2>
+            <p data-i18n="s2_p">Chúng tôi cấp cho bạn quyền sử dụng Ứng dụng trên các thiết bị iPhone, iPad hoặc Android mà bạn sở hữu hoặc quản lý, trong phạm vi quy định sử dụng của cửa hàng nơi bạn tải Ứng dụng, theo các điều khoản sau:</p>
+            <ul>
+                <li data-i18n="s2_li1">Bạn không được sao chép, sửa đổi, phân phối hoặc bán lại Ứng dụng</li>
+                <li data-i18n="s2_li2">Bạn không được dịch ngược (reverse engineer) hoặc trích xuất mã nguồn</li>
+                <li data-i18n="s2_li3">Bạn không được sử dụng Ứng dụng cho mục đích bất hợp pháp</li>
+                <li data-i18n="s2_li4">Ảnh và tài liệu bạn tạo ra có thể dùng cho mục đích cá nhân hoặc thương mại (xem mục 4.2)</li>
+            </ul>
+            <div class="info-section">
+                <p data-i18n-html="s2_store">Nếu bạn tải Ứng dụng từ App Store, <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" style="color: #667eea; font-weight: 500;">Apple Standard EULA</a> cũng được áp dụng; nếu tải từ Google Play, <a href="https://play.google.com/about/play-terms/" target="_blank" style="color: #667eea; font-weight: 500;">Điều khoản dịch vụ của Google Play</a> cũng được áp dụng. Apple và Google không phải là bên cung cấp Ứng dụng và không chịu trách nhiệm về Ứng dụng hay việc hỗ trợ Ứng dụng.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2 data-i18n="s3_h2">3. Fotolayra Pro — Mua Hàng Trong Ứng Dụng</h2>
+            <p data-i18n-html="s3_p">
+                Fotolayra tải về <strong>miễn phí</strong> và <strong>không có quảng cáo</strong>. Lớp, mặt nạ, vùng
+                chọn, retouch, bộ lọc và xuất ảnh thường (JPEG, PNG, HEIC, PDF…) đều miễn phí. Gói đăng ký tuỳ chọn
+                <strong>Fotolayra Pro</strong> mở khoá tách nền không giới hạn, xuất PSD/ORA giữ lớp và bỏ hình mờ khi
+                xuất.
+            </p>
+
+            <h3 data-i18n="s3_1_h3">3.1 Các gói Fotolayra Pro</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th data-i18n="s3_1_th1">Gói</th>
+                        <th data-i18n="s3_1_th2">Hình thức</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-i18n="s3_1_row1_plan">Gói tháng</td>
+                        <td data-i18n="s3_1_row1_desc">Thuê bao tự động gia hạn hàng tháng</td>
+                    </tr>
+                    <tr>
+                        <td data-i18n="s3_1_row2_plan">Gói năm</td>
+                        <td data-i18n="s3_1_row2_desc">Thuê bao tự động gia hạn hàng năm</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 data-i18n="s3_2_h3">3.2 Thanh toán &amp; tự động gia hạn</h3>
+            <ul>
+                <li data-i18n="s3_2_li1">Khoản thanh toán được trừ vào tài khoản Apple ID (qua StoreKit 2) hoặc tài khoản Google Play (qua Google Play Billing) của bạn ngay khi xác nhận mua</li>
+                <li data-i18n="s3_2_li2">Gói thuê bao tự động gia hạn trừ khi bạn huỷ: trên App Store, ít nhất 24 giờ trước khi kết thúc chu kỳ hiện tại; trên Google Play, trước ngày gia hạn</li>
+                <li data-i18n="s3_2_li3">Phí gia hạn được trừ trong vòng 24 giờ trước khi kết thúc chu kỳ (App Store) hoặc vào ngày gia hạn (Google Play), với cùng mức giá trừ khi bạn đã được cửa hàng thông báo thay đổi giá trước đó</li>
+                <li data-i18n-html="s3_2_li4">Quản lý hoặc huỷ thuê bao bất cứ lúc nào: trên iPhone/iPad tại Cài đặt &gt; [tên bạn] &gt; Đăng ký; trên Android tại ứng dụng Google Play &gt; ảnh hồ sơ &gt; Thanh toán và gói thuê bao &gt; Gói thuê bao — <strong>không thể huỷ trực tiếp trong Ứng dụng</strong></li>
+                <li data-i18n="s3_2_li5">Huỷ gia hạn không hoàn lại phần thời gian còn lại trong chu kỳ hiện tại; bạn vẫn dùng được Pro tới hết chu kỳ đã thanh toán</li>
+                <li data-i18n="s3_2_li6">Khi gói hết hạn, tài liệu đã tạo vẫn còn nguyên trên máy; chỉ các tính năng Pro bị khoá lại</li>
+                <li data-i18n="s3_2_li7">Gói Pro gắn với tài khoản cửa hàng đã mua: tự động khôi phục trên thiết bị khác khi bạn dùng cùng Apple ID hoặc cùng tài khoản Google, nhưng gói mua trên App Store không dùng được trên Android và ngược lại</li>
+            </ul>
+
+            <h3 data-i18n="s3_3_h3">3.3 Hoàn tiền</h3>
+            <p data-i18n="s3_3_p">Mọi giao dịch mua được xử lý bởi Apple App Store hoặc Google Play. Với App Store, yêu cầu hoàn tiền vui lòng thực hiện trực tiếp qua Apple theo chính sách hoàn tiền của Apple. Với Google Play, bạn có thể yêu cầu hoàn tiền qua Google Play theo chính sách hoàn tiền của Google; nếu Google hướng dẫn bạn liên hệ nhà phát triển, hãy gửi phản hồi cho chúng tôi qua GitHub kèm mã đơn hàng (GPA.…) và chúng tôi sẽ xem xét theo chính sách của Google Play. Ngoài các trường hợp trên, chúng tôi không trực tiếp xử lý hoặc đảm bảo hoàn tiền.</p>
+
+            <div class="info-section">
+                <p data-i18n="s3_info">Giá hiển thị tại thời điểm mua có thể khác nhau theo khu vực/loại tiền tệ theo quy định của Apple App Store hoặc Google Play, và có thể thay đổi theo thời gian; giá mới không áp dụng cho chu kỳ đã thanh toán.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2 data-i18n="s4_h2">4. Nội Dung &amp; Kết Quả Tự Động</h2>
+
+            <h3 data-i18n="s4_1_h3">4.1 Quyền Sở Hữu Trí Tuệ</h3>
+            <ul>
+                <li data-i18n="s4_1_li1">Tất cả thiết kế, mã nguồn và tài nguyên của Ứng dụng đều thuộc sở hữu của chúng tôi</li>
+                <li data-i18n="s4_1_li2">Mẫu và mockup đi kèm Ứng dụng được cấp phép để bạn dùng trong tài liệu của mình, nhưng không được trích xuất để phân phối lại như một bộ mẫu riêng</li>
+            </ul>
+
+            <h3 data-i18n="s4_2_h3">4.2 Nội Dung Của Bạn</h3>
+            <ul>
+                <li data-i18n="s4_2_li1">Ảnh và tài liệu bạn chỉnh sửa, xuất ra bằng Ứng dụng hoàn toàn thuộc về bạn</li>
+                <li data-i18n="s4_2_li2">Tài liệu được lưu cục bộ trên thiết bị của bạn, chúng tôi không có bản sao</li>
+                <li data-i18n="s4_2_li3">Chúng tôi không chịu trách nhiệm về việc mất mát dữ liệu khi bạn xoá tài liệu hoặc gỡ ứng dụng</li>
+            </ul>
+
+            <h3 data-i18n="s4_3_h3">4.3 Tách Lớp, Tách Nền và File PSD</h3>
+            <p data-i18n="s4_3_p">
+                Tách lớp ảnh, tách nền, nhận diện chữ, chọn chủ thể và lấp từ vùng xung quanh là các xử lý tự động và có
+                thể cho kết quả không hoàn hảo tuỳ theo ảnh gốc. Ứng dụng hỗ trợ phần lớn tính năng của file PSD và
+                ORA, nhưng một số thành phần nâng cao do phần mềm khác tạo ra có thể không hiển thị hoặc lưu lại y hệt.
+                Hãy giữ bản gốc của những file quan trọng.
+            </p>
+
+            <div class="info-section">
+                <p data-i18n="s4_info">
+                    Bạn chịu trách nhiệm đảm bảo mình có đầy đủ quyền đối với ảnh, phông chữ, mockup hoặc bất kỳ tài liệu
+                    nào của bên thứ ba mà bạn đưa vào chỉnh sửa, đặc biệt khi chia sẻ hoặc dùng ảnh đã chỉnh sửa cho mục
+                    đích thương mại.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2 data-i18n="s5_h2">5. Từ Chối Bảo Hành</h2>
+            <p data-i18n="s5_p">Ứng dụng được cung cấp "nguyên trạng" (AS IS) mà không có bất kỳ bảo đảm nào. Chúng tôi không đảm bảo:</p>
+            <ul>
+                <li data-i18n="s5_li1">Ứng dụng sẽ hoạt động không gián đoạn hoặc không có lỗi</li>
+                <li data-i18n="s5_li2">Kết quả tách lớp, tách nền hay nhận diện chữ luôn đạt chất lượng như mong đợi</li>
+                <li data-i18n="s5_li3">Mọi file PSD/ORA từ phần mềm khác đều mở và lưu lại chính xác tuyệt đối</li>
+                <li data-i18n="s5_li4">Tính tương thích với mọi phiên bản hệ điều hành hoặc mọi thiết bị</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2 data-i18n="s6_h2">6. Giới Hạn Trách Nhiệm</h2>
+            <p data-i18n="s6_p">Chúng tôi không chịu trách nhiệm về:</p>
+            <ul>
+                <li data-i18n="s6_li1">Mất mát tài liệu hoặc dữ liệu do người dùng tự xoá hoặc gỡ ứng dụng</li>
+                <li data-i18n="s6_li2">Thiệt hại gián tiếp phát sinh từ việc sử dụng Ứng dụng hoặc kết quả xử lý tự động</li>
+                <li data-i18n="s6_li3">Nội dung do người dùng tạo ra hoặc chia sẻ bằng Ứng dụng</li>
+                <li data-i18n="s6_li4">Các vấn đề thanh toán, gia hạn hoặc hoàn tiền thuộc phạm vi xử lý của Apple App Store hoặc Google Play</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2 data-i18n="s7_h2">7. Thay Đổi Điều Khoản</h2>
+            <p data-i18n="s7_p">
+                Chúng tôi có quyền cập nhật Điều khoản này, kể cả nội dung hoặc giá của gói Fotolayra Pro. Thay đổi sẽ
+                có hiệu lực ngay khi được công bố tại trang này. Bạn nên kiểm tra định kỳ để cập nhật thông tin mới
+                nhất.
+            </p>
+        </section>
+
+        <section>
+            <h2 data-i18n="s8_h2">8. Chấm Dứt Sử Dụng</h2>
+            <p data-i18n="s8_p">Chúng tôi có quyền chấm dứt hoặc tạm ngưng quyền truy cập của bạn nếu vi phạm các điều khoản.</p>
+        </section>
+
+        <section>
+            <h2 data-i18n="s9_h2">9. Luật Áp Dụng</h2>
+            <p data-i18n="s9_p">Các điều khoản này được điều chỉnh bởi pháp luật Việt Nam.</p>
+        </section>
+
+        <section>
+            <h2 data-i18n="s10_h2">10. Liên Hệ</h2>
+            <p data-i18n="s10_p">Nếu có câu hỏi về Điều Khoản Sử Dụng, vui lòng liên hệ:</p>
+
+            <div class="contact-info">
+                <p data-i18n-html="s10_email"><strong>🐙 GitHub:</strong> <a href="https://github.com/imsuunc/imsuunc.github.io/issues">GitHub Issues</a></p>
+                <p data-i18n-html="s10_support"><strong>📞 Trang hỗ trợ:</strong> <a href="support.html">support.html</a></p>
+            </div>
+        </section>
+
+        <section>
+            <h2 data-i18n="refs_h2">Tài Liệu Tham Khảo</h2>
+            <ul>
+                <li><a href="privacy.html" style="color: #667eea; font-weight: 500;" data-i18n="refs_privacy">Chính Sách Quyền Riêng Tư</a></li>
+                <li><a href="support.html" style="color: #667eea; font-weight: 500;" data-i18n="refs_support">Trang Hỗ Trợ</a></li>
+                <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" style="color: #667eea; font-weight: 500;">Apple Standard EULA</a></li>
+                <li><a href="https://play.google.com/about/play-terms/" target="_blank" style="color: #667eea; font-weight: 500;" data-i18n="refs_gplay">Điều khoản dịch vụ của Google Play</a></li>
+            </ul>
+        </section>
+
+        <div class="warning-box" style="margin-top: 30px; text-align: center;">
+            <p style="font-weight: bold;" data-i18n="agree_note">
+                Bằng việc sử dụng ứng dụng, bạn đã đọc, hiểu và đồng ý với các điều khoản trên.
+            </p>
+        </div>
+
+        <footer>
+            <p>&copy; 2026. All rights reserved.</p>
+            <p style="margin-top: 10px;"><em data-i18n="footer_updated">Cập nhật lần cuối: 21/11/2026</em></p>
+        </footer>
+    </div>
+
+    <script>
+        var translations = {
+            page_title: { vi: 'Điều Khoản Sử Dụng - Fotolayra', en: 'Terms of Use - Fotolayra' },
+            back_link: { vi: '← Quay lại trang Fotolayra', en: '← Back to Fotolayra' },
+            page_h1: { vi: '📋 Điều Khoản Sử Dụng', en: '📋 Terms of Use' },
+            page_subtitle: { vi: 'Fotolayra - Sửa Ảnh Theo Lớp', en: 'Fotolayra - Layer Photo Editor' },
+            update_date: { vi: "Cập nhật lần cuối: 21/11/2026", en: "Last updated: Nov 21, 2026" },
+
+            s1_h2: { vi: '1. Chấp Nhận Điều Khoản', en: '1. Acceptance of Terms' },
+            s1_p: { vi: "Bằng việc tải xuống, cài đặt và sử dụng ứng dụng <strong>Fotolayra</strong> (\"Ứng dụng\") trên iOS/iPadOS hoặc Android, bạn đồng ý tuân thủ các điều khoản và điều kiện được nêu trong tài liệu này. Nếu bạn không đồng ý, vui lòng không sử dụng ứng dụng.", en: "By downloading, installing and using the <strong>Fotolayra</strong> app (the \"App\") on iOS/iPadOS or Android, you agree to the terms and conditions set out in this document. If you do not agree, please do not use the App." },
+
+            s2_h2: { vi: '2. Giấy Phép Sử Dụng', en: '2. License to Use' },
+            s2_p: { vi: "Chúng tôi cấp cho bạn quyền sử dụng Ứng dụng trên các thiết bị iPhone, iPad hoặc Android mà bạn sở hữu hoặc quản lý, trong phạm vi quy định sử dụng của cửa hàng nơi bạn tải Ứng dụng, theo các điều khoản sau:", en: "We grant you a license to use the App on iPhone, iPad or Android devices that you own or control, within the usage rules of the store you downloaded it from, under the following terms:" },
+            s2_li1: { vi: 'Bạn không được sao chép, sửa đổi, phân phối hoặc bán lại Ứng dụng', en: 'You may not copy, modify, distribute, or resell the App' },
+            s2_li2: { vi: 'Bạn không được dịch ngược (reverse engineer) hoặc trích xuất mã nguồn', en: 'You may not reverse engineer or extract the source code' },
+            s2_li3: { vi: 'Bạn không được sử dụng Ứng dụng cho mục đích bất hợp pháp', en: 'You may not use the App for any unlawful purpose' },
+            s2_li4: { vi: 'Ảnh và tài liệu bạn tạo ra có thể dùng cho mục đích cá nhân hoặc thương mại (xem mục 4.2)', en: 'The photos and documents you create may be used for personal or commercial purposes (see section 4.2)' },
+            s2_store: { vi: "Nếu bạn tải Ứng dụng từ App Store, <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" target=\"_blank\" style=\"color: #667eea; font-weight: 500;\">Apple Standard EULA</a> cũng được áp dụng; nếu tải từ Google Play, <a href=\"https://play.google.com/about/play-terms/\" target=\"_blank\" style=\"color: #667eea; font-weight: 500;\">Điều khoản dịch vụ của Google Play</a> cũng được áp dụng. Apple và Google không phải là bên cung cấp Ứng dụng và không chịu trách nhiệm về Ứng dụng hay việc hỗ trợ Ứng dụng.", en: "If you downloaded the App from the App Store, the <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" target=\"_blank\" style=\"color: #667eea; font-weight: 500;\">Apple Standard EULA</a> also applies; if from Google Play, the <a href=\"https://play.google.com/about/play-terms/\" target=\"_blank\" style=\"color: #667eea; font-weight: 500;\">Google Play Terms of Service</a> also apply. Apple and Google are not the providers of the App and are not responsible for the App or its support." },
+
+            s3_h2: { vi: '3. Fotolayra Pro — Mua Hàng Trong Ứng Dụng', en: '3. Fotolayra Pro — In-App Purchases' },
+            s3_p: { vi: 'Fotolayra tải về <strong>miễn phí</strong> và <strong>không có quảng cáo</strong>. Lớp, mặt nạ, vùng chọn, retouch, bộ lọc và xuất ảnh thường (JPEG, PNG, HEIC, PDF…) đều miễn phí. Gói đăng ký tuỳ chọn <strong>Fotolayra Pro</strong> mở khoá tách nền không giới hạn, xuất PSD/ORA giữ lớp và bỏ hình mờ khi xuất.', en: 'Fotolayra is <strong>free</strong> to download and has <strong>no ads</strong>. Layers, masks, selections, retouching, filters and flat exports (JPEG, PNG, HEIC, PDF…) are free. The optional <strong>Fotolayra Pro</strong> subscription unlocks unlimited Cutout and layered PSD/ORA export, and removes the export watermark.' },
+
+            s3_1_h3: { vi: '3.1 Các gói Fotolayra Pro', en: '3.1 Fotolayra Pro Plans' },
+            s3_1_th1: { vi: 'Gói', en: 'Plan' },
+            s3_1_th2: { vi: 'Hình thức', en: 'Format' },
+            s3_1_row1_plan: { vi: 'Gói tháng', en: 'Monthly plan' },
+            s3_1_row1_desc: { vi: 'Thuê bao tự động gia hạn hàng tháng', en: 'Auto-renewing monthly subscription' },
+            s3_1_row2_plan: { vi: 'Gói năm', en: 'Yearly plan' },
+            s3_1_row2_desc: { vi: 'Thuê bao tự động gia hạn hàng năm', en: 'Auto-renewing yearly subscription' },
+
+            s3_2_h3: { vi: '3.2 Thanh toán & tự động gia hạn', en: '3.2 Payment & Auto-Renewal' },
+            s3_2_li1: { vi: "Khoản thanh toán được trừ vào tài khoản Apple ID (qua StoreKit 2) hoặc tài khoản Google Play (qua Google Play Billing) của bạn ngay khi xác nhận mua", en: "Payment is charged to your Apple ID account (via StoreKit 2) or your Google Play account (via Google Play Billing) at confirmation of purchase" },
+            s3_2_li2: { vi: "Gói thuê bao tự động gia hạn trừ khi bạn huỷ: trên App Store, ít nhất 24 giờ trước khi kết thúc chu kỳ hiện tại; trên Google Play, trước ngày gia hạn", en: "The subscription renews automatically unless you cancel: on the App Store, at least 24 hours before the end of the current period; on Google Play, before the renewal date" },
+            s3_2_li3: { vi: "Phí gia hạn được trừ trong vòng 24 giờ trước khi kết thúc chu kỳ (App Store) hoặc vào ngày gia hạn (Google Play), với cùng mức giá trừ khi bạn đã được cửa hàng thông báo thay đổi giá trước đó", en: "Renewal is charged within 24 hours before the end of the period (App Store) or on the renewal date (Google Play), at the same price unless the store has notified you of a price change beforehand" },
+            s3_2_li4: { vi: "Quản lý hoặc huỷ thuê bao bất cứ lúc nào: trên iPhone/iPad tại Cài đặt &gt; [tên bạn] &gt; Đăng ký; trên Android tại ứng dụng Google Play &gt; ảnh hồ sơ &gt; Thanh toán và gói thuê bao &gt; Gói thuê bao — <strong>không thể huỷ trực tiếp trong Ứng dụng</strong>", en: "Manage or cancel at any time: on iPhone/iPad in Settings &gt; [your name] &gt; Subscriptions; on Android in the Google Play app &gt; profile picture &gt; Payments &amp; subscriptions &gt; Subscriptions — <strong>it cannot be cancelled inside the App</strong>" },
+            s3_2_li5: { vi: 'Huỷ gia hạn không hoàn lại phần thời gian còn lại trong chu kỳ hiện tại; bạn vẫn dùng được Pro tới hết chu kỳ đã thanh toán', en: 'Cancelling does not refund the rest of the current period; you keep Pro until the end of the period already paid for' },
+            s3_2_li6: { vi: 'Khi gói hết hạn, tài liệu đã tạo vẫn còn nguyên trên máy; chỉ các tính năng Pro bị khoá lại', en: 'When the subscription ends, your documents stay on your device; only the Pro features are locked again' },
+            s3_2_li7: { vi: "Gói Pro gắn với tài khoản cửa hàng đã mua: tự động khôi phục trên thiết bị khác khi bạn dùng cùng Apple ID hoặc cùng tài khoản Google, nhưng gói mua trên App Store không dùng được trên Android và ngược lại", en: "Pro is tied to the store account that bought it: it restores on other devices signed in to the same Apple ID or Google account, but a subscription bought on the App Store does not carry over to Android, and vice versa" },
+
+            s3_3_h3: { vi: '3.3 Hoàn tiền', en: '3.3 Refunds' },
+            s3_3_p: { vi: "Mọi giao dịch mua được xử lý bởi Apple App Store hoặc Google Play. Với App Store, yêu cầu hoàn tiền vui lòng thực hiện trực tiếp qua Apple theo chính sách hoàn tiền của Apple. Với Google Play, bạn có thể yêu cầu hoàn tiền qua Google Play theo chính sách hoàn tiền của Google; nếu Google hướng dẫn bạn liên hệ nhà phát triển, hãy gửi phản hồi cho chúng tôi qua GitHub kèm mã đơn hàng (GPA.…) và chúng tôi sẽ xem xét theo chính sách của Google Play. Ngoài các trường hợp trên, chúng tôi không trực tiếp xử lý hoặc đảm bảo hoàn tiền.", en: "All purchases are processed by the Apple App Store or Google Play. For the App Store, please request refunds directly from Apple under Apple's refund policy. For Google Play, you can request a refund through Google Play under Google's refund policy; if Google directs you to the developer, email us with your order number (GPA.…) and we will review it under Google Play's policies. Beyond these cases we do not directly process or guarantee refunds." },
+            s3_info: { vi: "Giá hiển thị tại thời điểm mua có thể khác nhau theo khu vực/loại tiền tệ theo quy định của Apple App Store hoặc Google Play, và có thể thay đổi theo thời gian; giá mới không áp dụng cho chu kỳ đã thanh toán.", en: "Prices shown at purchase may vary by region/currency under Apple App Store or Google Play rules and may change over time; a new price never applies to a period already paid for." },
+
+            s4_h2: { vi: '4. Nội Dung & Kết Quả Tự Động', en: '4. Content & Automatic Results' },
+            s4_1_h3: { vi: '4.1 Quyền Sở Hữu Trí Tuệ', en: '4.1 Intellectual Property Rights' },
+            s4_1_li1: { vi: 'Tất cả thiết kế, mã nguồn và tài nguyên của Ứng dụng đều thuộc sở hữu của chúng tôi', en: 'All designs, source code, and assets of the App are owned by us' },
+            s4_1_li2: { vi: 'Mẫu và mockup đi kèm Ứng dụng được cấp phép để bạn dùng trong tài liệu của mình, nhưng không được trích xuất để phân phối lại như một bộ mẫu riêng', en: 'Templates and mockups included with the App are licensed for use in your own documents, but may not be extracted and redistributed as a template pack of their own' },
+
+            s4_2_h3: { vi: '4.2 Nội Dung Của Bạn', en: '4.2 Your Content' },
+            s4_2_li1: { vi: 'Ảnh và tài liệu bạn chỉnh sửa, xuất ra bằng Ứng dụng hoàn toàn thuộc về bạn', en: 'The photos and documents you edit and export with the App belong entirely to you' },
+            s4_2_li2: { vi: 'Tài liệu được lưu cục bộ trên thiết bị của bạn, chúng tôi không có bản sao', en: 'Documents are stored locally on your device; we keep no copy' },
+            s4_2_li3: { vi: 'Chúng tôi không chịu trách nhiệm về việc mất mát dữ liệu khi bạn xoá tài liệu hoặc gỡ ứng dụng', en: 'We are not responsible for data loss when you delete a document or uninstall the App' },
+
+            s4_3_h3: { vi: '4.3 Tách Lớp, Tách Nền và File PSD', en: '4.3 Photo to Layers, Cutout and PSD Files' },
+            s4_3_p: { vi: 'Tách lớp ảnh, tách nền, nhận diện chữ, chọn chủ thể và lấp từ vùng xung quanh là các xử lý tự động và có thể cho kết quả không hoàn hảo tuỳ theo ảnh gốc. Ứng dụng hỗ trợ phần lớn tính năng của file PSD và ORA, nhưng một số thành phần nâng cao do phần mềm khác tạo ra có thể không hiển thị hoặc lưu lại y hệt. Hãy giữ bản gốc của những file quan trọng.', en: 'Photo to Layers, Cutout, text recognition, Select Subject and Surround Fill are automatic and may give imperfect results depending on the original photo. The App supports most PSD and ORA features, but some advanced elements created by other software may not display or save back exactly. Keep the originals of important files.' },
+
+            s4_info: { vi: 'Bạn chịu trách nhiệm đảm bảo mình có đầy đủ quyền đối với ảnh, phông chữ, mockup hoặc bất kỳ tài liệu nào của bên thứ ba mà bạn đưa vào chỉnh sửa, đặc biệt khi chia sẻ hoặc dùng ảnh đã chỉnh sửa cho mục đích thương mại.', en: 'You are responsible for ensuring you have full rights to any photos, fonts, mockups or other third-party material you use, especially when sharing the edited result or using it commercially.' },
+
+            s5_h2: { vi: '5. Từ Chối Bảo Hành', en: '5. Disclaimer of Warranty' },
+            s5_p: { vi: 'Ứng dụng được cung cấp "nguyên trạng" (AS IS) mà không có bất kỳ bảo đảm nào. Chúng tôi không đảm bảo:', en: 'The App is provided "AS IS" without any warranty. We do not guarantee:' },
+            s5_li1: { vi: 'Ứng dụng sẽ hoạt động không gián đoạn hoặc không có lỗi', en: 'The App will operate uninterrupted or error-free' },
+            s5_li2: { vi: 'Kết quả tách lớp, tách nền hay nhận diện chữ luôn đạt chất lượng như mong đợi', en: 'Photo to Layers, Cutout or text recognition will always meet expected quality' },
+            s5_li3: { vi: 'Mọi file PSD/ORA từ phần mềm khác đều mở và lưu lại chính xác tuyệt đối', en: 'Every PSD/ORA file from other software will open and save back perfectly' },
+            s5_li4: { vi: 'Tính tương thích với mọi phiên bản hệ điều hành hoặc mọi thiết bị', en: 'Compatibility with every operating system version or every device' },
+
+            s6_h2: { vi: '6. Giới Hạn Trách Nhiệm', en: '6. Limitation of Liability' },
+            s6_p: { vi: 'Chúng tôi không chịu trách nhiệm về:', en: 'We are not responsible for:' },
+            s6_li1: { vi: 'Mất mát tài liệu hoặc dữ liệu do người dùng tự xoá hoặc gỡ ứng dụng', en: 'Loss of documents or data resulting from the user deleting them or uninstalling the App' },
+            s6_li2: { vi: 'Thiệt hại gián tiếp phát sinh từ việc sử dụng Ứng dụng hoặc kết quả xử lý tự động', en: 'Indirect damages arising from use of the App or its automatic results' },
+            s6_li3: { vi: 'Nội dung do người dùng tạo ra hoặc chia sẻ bằng Ứng dụng', en: 'Content created or shared by users using the App' },
+            s6_li4: { vi: "Các vấn đề thanh toán, gia hạn hoặc hoàn tiền thuộc phạm vi xử lý của Apple App Store hoặc Google Play", en: "Payment, renewal, or refund issues, which fall under the Apple App Store's or Google Play's handling" },
+
+            s7_h2: { vi: '7. Thay Đổi Điều Khoản', en: '7. Changes to These Terms' },
+            s7_p: { vi: 'Chúng tôi có quyền cập nhật Điều khoản này, kể cả nội dung hoặc giá của gói Fotolayra Pro. Thay đổi sẽ có hiệu lực ngay khi được công bố tại trang này. Bạn nên kiểm tra định kỳ để cập nhật thông tin mới nhất.', en: 'We reserve the right to update these Terms, including what Fotolayra Pro includes and how it is priced. Changes take effect as soon as they are published on this page. You should check back periodically for the latest information.' },
+
+            s8_h2: { vi: '8. Chấm Dứt Sử Dụng', en: '8. Termination' },
+            s8_p: { vi: 'Chúng tôi có quyền chấm dứt hoặc tạm ngưng quyền truy cập của bạn nếu vi phạm các điều khoản.', en: 'We reserve the right to terminate or suspend your access if you violate these terms.' },
+
+            s9_h2: { vi: '9. Luật Áp Dụng', en: '9. Governing Law' },
+            s9_p: { vi: 'Các điều khoản này được điều chỉnh bởi pháp luật Việt Nam.', en: 'These terms are governed by the laws of Vietnam.' },
+
+            s10_h2: { vi: '10. Liên Hệ', en: '10. Contact' },
+            s10_p: { vi: 'Nếu có câu hỏi về Điều Khoản Sử Dụng, vui lòng liên hệ:', en: 'If you have questions about these Terms of Use, please contact:' },
+            s10_email: { vi: '<strong>🐙 GitHub:</strong> <a href="https://github.com/imsuunc/imsuunc.github.io/issues">GitHub Issues</a>', en: '<strong>🐙 GitHub:</strong> <a href="https://github.com/imsuunc/imsuunc.github.io/issues">GitHub Issues</a>' },
+            s10_website: { vi: '', en: '' },
+            s10_support: { vi: '<strong>📞 Trang hỗ trợ:</strong> <a href="support.html">support.html</a>', en: '<strong>📞 Support page:</strong> <a href="support.html">support.html</a>' },
+
+            refs_h2: { vi: 'Tài Liệu Tham Khảo', en: 'References' },
+            refs_privacy: { vi: 'Chính Sách Quyền Riêng Tư', en: 'Privacy Policy' },
+            refs_support: { vi: 'Trang Hỗ Trợ', en: 'Support Page' },
+            refs_gplay: { vi: "Điều khoản dịch vụ của Google Play", en: "Google Play Terms of Service" },
+
+            agree_note: { vi: 'Bằng việc sử dụng ứng dụng, bạn đã đọc, hiểu và đồng ý với các điều khoản trên.', en: 'By using the App, you confirm that you have read, understood, and agree to the terms above.' },
+            footer_updated: { vi: "Cập nhật lần cuối: 21/11/2026", en: "Last updated: Nov 21, 2026" }
+        };
+
+        function setLang(lang) {
+            document.querySelectorAll('[data-i18n]').forEach(function (el) {
+                var key = el.getAttribute('data-i18n');
+                var entry = translations[key];
+                if (entry && entry[lang] !== undefined) { el.textContent = entry[lang]; }
+            });
+            document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
+                var key = el.getAttribute('data-i18n-html');
+                var entry = translations[key];
+                if (entry && entry[lang] !== undefined) { el.innerHTML = entry[lang]; }
+            });
+            document.documentElement.setAttribute('lang', lang);
+            document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            try { localStorage.setItem('lang', lang); } catch (e) {}
+        }
+
+        var savedLang = 'vi';
+        try { savedLang = localStorage.getItem('lang') || 'vi'; } catch (e) {}
+        setLang(savedLang);
+    </script>
+</body>
+</html>

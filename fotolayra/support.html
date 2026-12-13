@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="page_title">Hỗ Trợ - Fotolayra</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #e4e4e7;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #1f1f2e;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #8b9cff;
+        }
+
+        h1 {
+            color: #8b9cff;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #8b9cff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        .lang-toggle {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .lang-toggle button {
+            background: #2a2a3e;
+            color: #a1a1aa;
+            border: 1px solid #3f3f5a;
+            padding: 6px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.85em;
+            transition: all 0.2s;
+        }
+
+        .lang-toggle button.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-color: transparent;
+        }
+
+        h2 {
+            color: #8b9cff;
+            margin: 30px 0 15px 0;
+            font-size: 1.8em;
+            border-bottom: 2px solid #8b9cff;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #a78bfa;
+            margin: 20px 0 10px 0;
+            font-size: 1.3em;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .contact-box h3 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .contact-box a {
+            color: white;
+            font-weight: bold;
+            font-size: 1.2em;
+            text-decoration: none;
+        }
+
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+
+        .faq-item {
+            background: #2a2a3e;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border-left: 4px solid #8b9cff;
+        }
+
+        .faq-item h3 {
+            color: #8b9cff;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        .links-section {
+            background: #2a2a3e;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .links-section a {
+            color: #8b9cff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .links-section a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #3f3f5a;
+            color: #a1a1aa;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link" data-i18n="back_link">← Quay lại trang Fotolayra</a>
+
+        <header>
+            <h1 data-i18n="page_h1">📞 Hỗ Trợ</h1>
+            <p data-i18n="page_subtitle">Fotolayra - Sửa Ảnh Theo Lớp</p>
+            <div class="lang-toggle">
+                <button type="button" id="btn-vi" onclick="setLang('vi')">VI</button>
+                <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+            </div>
+        </header>
+
+        <section>
+            <h2 data-i18n="contact_h2">Liên Hệ Hỗ Trợ</h2>
+            <p data-i18n="contact_p">Chúng tôi luôn sẵn sàng hỗ trợ bạn! Nếu bạn có câu hỏi, gặp vấn đề hoặc cần trợ giúp, vui lòng liên hệ với chúng tôi qua các kênh sau:</p>
+
+            <div class="contact-box">
+                <h3 data-i18n="contact_box_h3">🐙 Hỗ Trợ Qua GitHub</h3>
+                <a href="https://github.com/imsuunc/imsuunc.github.io/issues">GitHub Issues</a>
+                <p style="margin-top: 15px; font-size: 0.9em;" data-i18n="contact_response_time">Thời gian phản hồi: Trong vòng 24-48 giờ làm việc</p>
+            </div>
+        </section>
+
+        <section>
+            <h2 data-i18n="faq_h2">Câu Hỏi Thường Gặp (FAQ)</h2>
+
+            <div class="faq-item">
+                <h3 data-i18n="faq1_q">1. Làm sao để bắt đầu?</h3>
+                <ul>
+                    <li data-i18n="faq1_a1">Ở màn hình chính, mở một ảnh, file PSD/ORA, chọn dự án mẫu hoặc tạo tài liệu mới</li>
+                    <li data-i18n="faq1_a2">Thêm lớp, mặt nạ, vùng chọn, chữ hay bộ lọc; mọi thay đổi được tự động lưu</li>
+                    <li data-i18n="faq1_a3">Xong việc, xuất ra JPEG, PNG, HEIC, PDF… hoặc PSD/ORA giữ nguyên lớp</li>
+                </ul>
+            </div>
+
+            <div class="faq-item">
+                <h3 data-i18n="faq2_q">2. Tách lớp ảnh hoạt động như thế nào?</h3>
+                <ul>
+                    <li data-i18n="faq2_a1">Một chạm tách mỗi người, thú cưng hay đồ vật thành lớp riêng, chữ trong ảnh thành lớp chữ gõ lại được, và dựng lại phần nền phía sau</li>
+                    <li data-i18n="faq2_a2">Mọi xử lý chạy ngay trên máy, không cần Internet và ảnh không được gửi đi đâu</li>
+                    <li data-i18n="faq2_a3">Kết quả phụ thuộc vào ảnh gốc; bạn có thể sửa lại mặt nạ của từng lớp nếu cạnh chưa đẹp</li>
+                </ul>
+            </div>
+
+            <div class="faq-item">
+                <h3 data-i18n="faq3_q">3. Làm sao để mở và lưu file PSD?</h3>
+                <ul>
+                    <li data-i18n="faq3_a1">Mở file PSD hoặc ORA từ Tệp, AirDrop hay bảng chia sẻ; nhóm, mặt nạ và tên lớp được giữ nguyên</li>
+                    <li data-i18n="faq3_a2">Tài liệu mở từ PSD/ORA được lưu lại đúng định dạng đó; xuất PSD/ORA giữ lớp cần Fotolayra Pro</li>
+                    <li data-i18n="faq3_a3">Một số thành phần nâng cao từ phần mềm khác có thể hiển thị khác đi — hãy giữ bản gốc của file quan trọng</li>
+                </ul>
+            </div>
+
+            <div class="faq-item">
+                <h3 data-i18n="faq4_q">4. Làm mockup thế nào?</h3>
+                <ul>
+                    <li data-i18n="faq4_a1">Chọn lớp giữ chỗ (màn hình, tranh in, ảnh trong mẫu) rồi dùng Thay nội dung — ảnh của bạn được kéo khớp bốn góc, giữ nguyên mặt nạ, hiệu ứng và bộ lọc</li>
+                    <li data-i18n="faq4_a2">Dùng "Mỗi ảnh một mockup" để đưa cả bộ ảnh vào cùng một mockup và lưu vào Ảnh</li>
+                </ul>
+            </div>
+
+            <div class="faq-item">
+                <h3 data-i18n="faq5_q">5. Fotolayra Pro khác gì bản miễn phí?</h3>
+                <ul>
+                    <li data-i18n="faq5_a1">Bản miễn phí không có quảng cáo: lớp, mặt nạ, vùng chọn, retouch, bộ lọc và xuất ảnh thường đều dùng được</li>
+                    <li data-i18n="faq5_a2">Fotolayra Pro (gói tháng hoặc năm) thêm tách nền không giới hạn, xuất PSD/ORA giữ lớp và bỏ hình mờ khi xuất</li>
+                    <li data-i18n="faq5_a3">Đã mua trên máy khác? Gói Pro tự động khôi phục khi bạn dùng cùng Apple ID (iOS) hoặc cùng tài khoản Google (Android). Gói mua trên App Store không dùng được trên Android và ngược lại</li>
+                    <li data-i18n="faq5_a4">Quản lý hoặc huỷ gói tại Cài đặt &gt; [tên bạn] &gt; Đăng ký trên iPhone/iPad, hoặc Google Play &gt; ảnh hồ sơ &gt; Thanh toán và gói thuê bao &gt; Gói thuê bao trên Android</li>
+                </ul>
+            </div>
+
+            <div class="faq-item">
+                <h3 data-i18n="faq6_q">6. Ứng dụng có thu thập thông tin cá nhân không?</h3>
+                <ul>
+                    <li data-i18n="faq6_a1">Không cần tài khoản, không quảng cáo, không theo dõi. Ảnh và tài liệu chỉ lưu trên máy bạn</li>
+                    <li data-i18n="faq6_a2">Ứng dụng chỉ dùng số liệu sử dụng ẩn danh và thông báo (nếu bạn cho phép)</li>
+                    <li data-i18n-html="faq6_a3">Xem chi tiết tại <a href="privacy.html" style="color: #667eea;">Chính Sách Quyền Riêng Tư</a></li>
+                </ul>
+            </div>
+
+            <div class="faq-item">
+                <h3 data-i18n="faq7_q">7. Làm sao để xoá tài liệu hoặc sao lưu?</h3>
+                <ul>
+                    <li data-i18n="faq7_a1">Xoá từng tài liệu ngay trong màn hình chính, hoặc xoá toàn bộ bằng cách gỡ cài đặt ứng dụng</li>
+                    <li data-i18n="faq7_a2">Tài liệu không được đồng bộ lên máy chủ — hãy xuất PSD/ORA để giữ bản sao những tài liệu quan trọng</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2 data-i18n="bugreport_h2">Báo Lỗi</h2>
+            <p data-i18n="bugreport_p">Nếu bạn gặp lỗi trong quá trình sử dụng, vui lòng gửi phản hồi cho chúng tôi qua GitHub kèm theo:</p>
+            <ul>
+                <li data-i18n="bugreport_li1">Mô tả chi tiết lỗi (đang làm gì thì xảy ra lỗi)</li>
+                <li data-i18n="bugreport_li2">Thiết bị, phiên bản hệ điều hành và phiên bản ứng dụng</li>
+                <li data-i18n="bugreport_li3">Ảnh chụp màn hình, hoặc file PSD/ORA gây lỗi (nếu bạn đồng ý chia sẻ)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2 data-i18n="feedback_h2">Góp Ý & Đề Xuất Tính Năng</h2>
+            <p data-i18n="feedback_p">Chúng tôi rất mong nhận được ý kiến đóng góp từ bạn! Hãy gửi cho chúng tôi qua GitHub với:</p>
+            <ul>
+                <li data-i18n="feedback_li1">Công cụ, bộ lọc, mẫu hoặc mockup bạn muốn thêm vào</li>
+                <li data-i18n="feedback_li2">Cải tiến giao diện trên iPhone, iPad hoặc Android</li>
+                <li data-i18n="feedback_li3">Bất kỳ ý tưởng nào khác</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2 data-i18n="moreinfo_h2">Thông Tin Thêm</h2>
+            <div class="links-section">
+                <p data-i18n-html="moreinfo_docs_label"><strong>📄 Tài liệu quan trọng:</strong></p>
+                <ul style="margin-left: 0; list-style: none;">
+                    <li style="margin: 10px 0;" data-i18n-html="moreinfo_privacy_link">→ <a href="privacy.html">Chính Sách Quyền Riêng Tư</a></li>
+                    <li style="margin: 10px 0;" data-i18n-html="moreinfo_terms_link">→ <a href="terms.html">Điều Khoản Sử Dụng</a></li>
+                </ul>
+                <p><strong data-i18n="moreinfo_email_label">🐙 GitHub:</strong> <a href="https://github.com/imsuunc/imsuunc.github.io/issues">GitHub Issues</a></p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026. All rights reserved.</p>
+            <p style="margin-top: 10px;"><em data-i18n="footer_updated">Cập nhật lần cuối: 21/11/2026</em></p>
+        </footer>
+    </div>
+
+    <script>
+        var translations = {
+            page_title: { vi: "Hỗ Trợ - Fotolayra", en: "Support - Fotolayra" },
+            back_link: { vi: "← Quay lại trang Fotolayra", en: "← Back to Fotolayra" },
+            page_h1: { vi: "📞 Hỗ Trợ", en: "📞 Support" },
+            page_subtitle: { vi: "Fotolayra - Sửa Ảnh Theo Lớp", en: "Fotolayra - Layer Photo Editor" },
+
+            contact_h2: { vi: "Liên Hệ Hỗ Trợ", en: "Contact Support" },
+            contact_p: { vi: "Chúng tôi luôn sẵn sàng hỗ trợ bạn! Nếu bạn có câu hỏi, gặp vấn đề hoặc cần trợ giúp, vui lòng liên hệ với chúng tôi qua các kênh sau:", en: "We're always here to help! If you have questions, run into issues, or need assistance, please reach out to us through the following channels:" },
+            contact_box_h3: { vi: "🐙 Hỗ Trợ Qua GitHub", en: "🐙 Support on GitHub" },
+            contact_response_time: { vi: "Thời gian phản hồi: Trong vòng 24-48 giờ làm việc", en: "Response time: Within 24-48 business hours" },
+
+            faq_h2: { vi: "Câu Hỏi Thường Gặp (FAQ)", en: "Frequently Asked Questions (FAQ)" },
+
+            faq1_q: { vi: "1. Làm sao để bắt đầu?", en: "1. How do I get started?" },
+            faq1_a1: { vi: "Ở màn hình chính, mở một ảnh, file PSD/ORA, chọn dự án mẫu hoặc tạo tài liệu mới", en: "From Home, open a photo or a PSD/ORA file, pick a sample project, or create a new document" },
+            faq1_a2: { vi: "Thêm lớp, mặt nạ, vùng chọn, chữ hay bộ lọc; mọi thay đổi được tự động lưu", en: "Add layers, masks, selections, text or filters; every change is saved automatically" },
+            faq1_a3: { vi: "Xong việc, xuất ra JPEG, PNG, HEIC, PDF… hoặc PSD/ORA giữ nguyên lớp", en: "When you're done, export to JPEG, PNG, HEIC, PDF… or a layered PSD/ORA" },
+
+            faq2_q: { vi: "2. Tách lớp ảnh hoạt động như thế nào?", en: "2. How does Photo to Layers work?" },
+            faq2_a1: { vi: "Một chạm tách mỗi người, thú cưng hay đồ vật thành lớp riêng, chữ trong ảnh thành lớp chữ gõ lại được, và dựng lại phần nền phía sau", en: "One tap gives each person, pet or object its own layer, turns text in the photo into live text you can retype, and rebuilds the background behind them" },
+            faq2_a2: { vi: "Mọi xử lý chạy ngay trên máy, không cần Internet và ảnh không được gửi đi đâu", en: "Everything runs on your device — no internet needed, and your photo is never sent anywhere" },
+            faq2_a3: { vi: "Kết quả phụ thuộc vào ảnh gốc; bạn có thể sửa lại mặt nạ của từng lớp nếu cạnh chưa đẹp", en: "Results depend on the original photo; you can touch up each layer's mask if an edge isn't clean" },
+
+            faq3_q: { vi: "3. Làm sao để mở và lưu file PSD?", en: "3. How do I open and save PSD files?" },
+            faq3_a1: { vi: "Mở file PSD hoặc ORA từ Tệp, AirDrop hay bảng chia sẻ; nhóm, mặt nạ và tên lớp được giữ nguyên", en: "Open a PSD or ORA from Files, AirDrop or the share sheet; groups, masks and layer names are kept" },
+            faq3_a2: { vi: "Tài liệu mở từ PSD/ORA được lưu lại đúng định dạng đó; xuất PSD/ORA giữ lớp cần Fotolayra Pro", en: "Documents opened from PSD/ORA save back to that format; layered PSD/ORA export needs Fotolayra Pro" },
+            faq3_a3: { vi: "Một số thành phần nâng cao từ phần mềm khác có thể hiển thị khác đi — hãy giữ bản gốc của file quan trọng", en: "Some advanced elements from other software may look different — keep the originals of important files" },
+
+            faq4_q: { vi: "4. Làm mockup thế nào?", en: "4. How do I make a mockup?" },
+            faq4_a1: { vi: "Chọn lớp giữ chỗ (màn hình, tranh in, ảnh trong mẫu) rồi dùng Thay nội dung — ảnh của bạn được kéo khớp bốn góc, giữ nguyên mặt nạ, hiệu ứng và bộ lọc", en: "Select a placeholder layer (a screen, a print, a template photo) and use Replace Contents — your photo is warped onto its corners, keeping its mask, style and filters" },
+            faq4_a2: { vi: "Dùng \"Mỗi ảnh một mockup\" để đưa cả bộ ảnh vào cùng một mockup và lưu vào Ảnh", en: "Use \"One mockup per photo\" to run a whole set through the same mockup and save them to Photos" },
+
+            faq5_q: { vi: "5. Fotolayra Pro khác gì bản miễn phí?", en: "5. How is Fotolayra Pro different from the free version?" },
+            faq5_a1: { vi: "Bản miễn phí không có quảng cáo: lớp, mặt nạ, vùng chọn, retouch, bộ lọc và xuất ảnh thường đều dùng được", en: "The free version has no ads: layers, masks, selections, retouching, filters and flat exports are all included" },
+            faq5_a2: { vi: "Fotolayra Pro (gói tháng hoặc năm) thêm tách nền không giới hạn, xuất PSD/ORA giữ lớp và bỏ hình mờ khi xuất", en: "Fotolayra Pro (monthly or yearly) adds unlimited Cutout and layered PSD/ORA export, and removes the export watermark" },
+            faq5_a3: { vi: "Đã mua trên máy khác? Gói Pro tự động khôi phục khi bạn dùng cùng Apple ID (iOS) hoặc cùng tài khoản Google (Android). Gói mua trên App Store không dùng được trên Android và ngược lại", en: "Bought on another device? Pro restores automatically with the same Apple ID (iOS) or the same Google account (Android). A subscription bought on the App Store does not carry over to Android, and vice versa" },
+            faq5_a4: { vi: "Quản lý hoặc huỷ gói tại Cài đặt > [tên bạn] > Đăng ký trên iPhone/iPad, hoặc Google Play > ảnh hồ sơ > Thanh toán và gói thuê bao > Gói thuê bao trên Android", en: "Manage or cancel in Settings > [your name] > Subscriptions on iPhone/iPad, or Google Play > profile picture > Payments & subscriptions > Subscriptions on Android" },
+
+            faq6_q: { vi: "6. Ứng dụng có thu thập thông tin cá nhân không?", en: "6. Does the app collect personal information?" },
+            faq6_a1: { vi: "Không cần tài khoản, không quảng cáo, không theo dõi. Ảnh và tài liệu chỉ lưu trên máy bạn", en: "No account, no ads, no tracking. Your photos and documents stay on your device" },
+            faq6_a2: { vi: "Ứng dụng chỉ dùng số liệu sử dụng ẩn danh và thông báo (nếu bạn cho phép)", en: "The app only uses anonymous usage metrics and notifications (if you allow them)" },
+            faq6_a3: { vi: 'Xem chi tiết tại <a href="privacy.html" style="color: #667eea;">Chính Sách Quyền Riêng Tư</a>', en: 'See details in our <a href="privacy.html" style="color: #667eea;">Privacy Policy</a>' },
+
+            faq7_q: { vi: "7. Làm sao để xoá tài liệu hoặc sao lưu?", en: "7. How do I delete or back up documents?" },
+            faq7_a1: { vi: "Xoá từng tài liệu ngay trong màn hình chính, hoặc xoá toàn bộ bằng cách gỡ cài đặt ứng dụng", en: "Delete individual documents from Home, or remove everything by uninstalling the app" },
+            faq7_a2: { vi: "Tài liệu không được đồng bộ lên máy chủ — hãy xuất PSD/ORA để giữ bản sao những tài liệu quan trọng", en: "Documents aren't synced to any server — export a PSD/ORA to keep a copy of important ones" },
+
+            bugreport_h2: { vi: "Báo Lỗi", en: "Report a Bug" },
+            bugreport_p: { vi: "Nếu bạn gặp lỗi trong quá trình sử dụng, vui lòng gửi phản hồi cho chúng tôi qua GitHub kèm theo:", en: "If you encounter a bug while using the app, please reach us on GitHub with the following:" },
+            bugreport_li1: { vi: "Mô tả chi tiết lỗi (đang làm gì thì xảy ra lỗi)", en: "A detailed description of the issue (what you were doing when it occurred)" },
+            bugreport_li2: { vi: "Thiết bị, phiên bản hệ điều hành và phiên bản ứng dụng", en: "Your device, OS version and app version" },
+            bugreport_li3: { vi: "Ảnh chụp màn hình, hoặc file PSD/ORA gây lỗi (nếu bạn đồng ý chia sẻ)", en: "Screenshots, or the PSD/ORA file that causes it (if you're happy to share it)" },
+
+            feedback_h2: { vi: "Góp Ý & Đề Xuất Tính Năng", en: "Feedback & Feature Requests" },
+            feedback_p: { vi: "Chúng tôi rất mong nhận được ý kiến đóng góp từ bạn! Hãy gửi cho chúng tôi qua GitHub với:", en: "We'd love to hear your feedback! Please reach us on GitHub with:" },
+            feedback_li1: { vi: "Công cụ, bộ lọc, mẫu hoặc mockup bạn muốn thêm vào", en: "Tools, filters, templates or mockups you'd like to see added" },
+            feedback_li2: { vi: "Cải tiến giao diện trên iPhone, iPad hoặc Android", en: "Interface improvements on iPhone, iPad or Android" },
+            feedback_li3: { vi: "Bất kỳ ý tưởng nào khác", en: "Any other ideas" },
+
+            moreinfo_h2: { vi: "Thông Tin Thêm", en: "More Information" },
+            moreinfo_docs_label: { vi: "<strong>📄 Tài liệu quan trọng:</strong>", en: "<strong>📄 Important documents:</strong>" },
+            moreinfo_privacy_link: { vi: '→ <a href="privacy.html">Chính Sách Quyền Riêng Tư</a>', en: '→ <a href="privacy.html">Privacy Policy</a>' },
+            moreinfo_terms_link: { vi: '→ <a href="terms.html">Điều Khoản Sử Dụng</a>', en: '→ <a href="terms.html">Terms of Use</a>' },
+            moreinfo_email_label: { vi: "🐙 GitHub:", en: "🐙 GitHub:" },
+            footer_updated: { vi: "Cập nhật lần cuối: 21/11/2026", en: "Last updated: Nov 21, 2026" }
+        };
+
+        function setLang(lang) {
+            document.querySelectorAll('[data-i18n]').forEach(function (el) {
+                var key = el.getAttribute('data-i18n');
+                var entry = translations[key];
+                if (entry && entry[lang] !== undefined) { el.textContent = entry[lang]; }
+            });
+            document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
+                var key = el.getAttribute('data-i18n-html');
+                var entry = translations[key];
+                if (entry && entry[lang] !== undefined) { el.innerHTML = entry[lang]; }
+            });
+            document.documentElement.setAttribute('lang', lang);
+            document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            try { localStorage.setItem('lang', lang); } catch (e) {}
+        }
+        var savedLang = 'vi';
+        try { savedLang = localStorage.getItem('lang') || 'vi'; } catch (e) {}
+        setLang(savedLang);
+    </script>
+</body>
+</html>

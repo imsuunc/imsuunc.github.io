@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="page_title">Fotolayra - Sửa Ảnh Theo Lớp</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #e4e4e7;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #1f1f2e;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: #8b9cff;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #a1a1aa;
+            font-size: 1.1em;
+        }
+
+        .lang-toggle {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .lang-toggle button {
+            background: #2a2a3e;
+            color: #a1a1aa;
+            border: 1px solid #3f3f5a;
+            padding: 6px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.85em;
+            transition: all 0.2s;
+        }
+
+        .lang-toggle button.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-color: transparent;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 30px 0;
+        }
+
+        .nav-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: inline-block;
+        }
+
+        .nav-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        section {
+            margin: 30px 0;
+        }
+
+        h2 {
+            color: #8b9cff;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+            border-bottom: 2px solid #8b9cff;
+            padding-bottom: 10px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .feature-card {
+            background: #2a2a3e;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #8b9cff;
+        }
+
+        .feature-card h3 {
+            color: #8b9cff;
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            background: #2a2a3e;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .contact-info a {
+            color: #8b9cff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .status-badge {
+            display: inline-block;
+            margin: 20px 0;
+            background: rgba(139, 156, 255, 0.15);
+            border: 1px dashed #8b9cff;
+            color: #a1a1aa;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 0.95em;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #3f3f5a;
+            color: #a1a1aa;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            nav {
+                flex-direction: column;
+            }
+
+            .nav-button {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="../index.html" style="color: #8b9cff; text-decoration: none; font-weight: 500;" data-i18n="back_link">← Tất cả ứng dụng</a>
+
+        <header style="margin-top: 20px;">
+            <h1 data-i18n="hero_title">🖼️ Fotolayra - Sửa Ảnh Theo Lớp</h1>
+            <p class="subtitle" data-i18n="hero_subtitle">Biến mọi ảnh thành các lớp: tách người, vật, chữ và nền để sửa riêng, đặt ảnh vào mockup và lưu thành PSD — ngay trên iPhone, iPad và Android</p>
+            <div class="lang-toggle">
+                <button type="button" id="btn-vi" onclick="setLang('vi')">VI</button>
+                <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+            </div>
+        </header>
+
+        <nav>
+            <a href="support.html" class="nav-button" data-i18n="nav_support">📞 Hỗ Trợ</a>
+            <a href="privacy.html" class="nav-button" data-i18n="nav_privacy">🔒 Quyền Riêng Tư</a>
+            <a href="terms.html" class="nav-button" data-i18n="nav_terms">📋 Điều Khoản</a>
+        </nav>
+
+        <section>
+            <h2 data-i18n="about_h2">Về Ứng Dụng</h2>
+            <p data-i18n-html="about_p"><strong>Fotolayra</strong> là trình sửa ảnh theo lớp cho iPhone, iPad và điện thoại, máy tính bảng Android. Một chạm tách từng người, từng vật thành lớp riêng, biến chữ trong ảnh thành lớp chữ gõ lại được và dựng lại phần nền phía sau, tất cả xử lý ngay trên máy. Mỗi ảnh là một tài liệu nhiều lớp (ảnh, chữ, hình, lớp tô màu và lớp điều chỉnh) mà bạn sắp xếp, tạo mặt nạ và sửa lại bất cứ lúc nào, rồi mang sang máy tính dưới dạng file PSD hoặc ORA giữ nguyên lớp. Không quảng cáo, không cần tài khoản.</p>
+
+            <span class="status-badge" data-i18n="status_soon">🚀 Sắp ra mắt trên App Store và Google Play</span>
+        </section>
+
+        <section>
+            <h2 data-i18n="features_h2">Tính Năng Nổi Bật</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3 data-i18n="feature1_title">🪄 Tách Lớp Ảnh</h3>
+                    <p data-i18n="feature1_desc">Một chạm tách mỗi người, thú cưng hay đồ vật thành lớp riêng; chữ trong ảnh thành lớp chữ gõ lại được; phần nền phía sau được dựng lại</p>
+                </div>
+                <div class="feature-card">
+                    <h3 data-i18n="feature2_title">📂 PSD &amp; ORA Hai Chiều</h3>
+                    <p data-i18n="feature2_desc">Mở file PSD, ORA giữ nguyên nhóm, mặt nạ và tên lớp, sửa trên điện thoại rồi lưu lại đúng định dạng</p>
+                </div>
+                <div class="feature-card">
+                    <h3 data-i18n="feature3_title">🖼️ Mockup</h3>
+                    <p data-i18n="feature3_desc">Đặt ảnh vào màn hình, tranh in hay mẫu có sẵn theo đúng phối cảnh; làm cả bộ ảnh, mỗi ảnh một mockup</p>
+                </div>
+                <div class="feature-card">
+                    <h3 data-i18n="feature4_title">🧩 Lớp &amp; Mặt Nạ</h3>
+                    <p data-i18n="feature4_desc">Lớp ảnh, chữ, hình, vector, lớp điều chỉnh; nhóm lồng nhau, clipping mask, 16 chế độ hoà trộn và hiệu ứng lớp</p>
+                </div>
+                <div class="feature-card">
+                    <h3 data-i18n="feature5_title">✂️ Vùng Chọn</h3>
+                    <p data-i18n="feature5_desc">Chọn khung, lasso, đũa thần, chọn nhanh và chọn chủ thể ngay trên máy; tinh chỉnh cạnh và lấp từ vùng xung quanh</p>
+                </div>
+                <div class="feature-card">
+                    <h3 data-i18n="feature6_title">🩹 Retouch &amp; Vẽ</h3>
+                    <p data-i18n="feature6_desc">Hàn điểm, con dấu sao chép, hoá lỏng, làm sáng/tối, cọ vẽ, gradient; hỗ trợ lực nhấn Apple Pencil trên iPad và bút cảm ứng trên Android</p>
+                </div>
+                <div class="feature-card">
+                    <h3 data-i18n="feature7_title">🎨 Bộ Lọc Trực Tiếp</h3>
+                    <p data-i18n="feature7_desc">77 điều chỉnh và bộ lọc như Levels, Curves, Gradient Map, LUT 3D — luôn sửa, ẩn hoặc xoá lại được</p>
+                </div>
+                <div class="feature-card">
+                    <h3 data-i18n="feature8_title">⚡ Chỉnh Hàng Loạt &amp; Mẫu</h3>
+                    <p data-i18n="feature8_desc">Lưu một phong cách thành công thức để áp cho cả bộ ảnh; mẫu nhiều lớp cho cưới, chân dung và sản phẩm</p>
+                </div>
+                <div class="feature-card">
+                    <h3 data-i18n="feature9_title">💎 Fotolayra Pro</h3>
+                    <p data-i18n="feature9_desc">Gói tháng/năm tuỳ chọn: tách nền không giới hạn, xuất PSD/ORA giữ lớp và bỏ hình mờ khi xuất. Các công cụ chỉnh sửa còn lại đều miễn phí</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 data-i18n="platforms_h2">Nền Tảng</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3 data-i18n="platform_ios_title">🍎 iPhone &amp; iPad</h3>
+                    <p data-i18n="platform_ios_desc">Tải trên App Store. Bảng Lớp cố định bên cạnh trên iPad, hỗ trợ lực nhấn Apple Pencil, lưu vào Ảnh hoặc Tệp.</p>
+                </div>
+                <div class="feature-card">
+                    <h3 data-i18n="platform_android_title">🤖 Android</h3>
+                    <p data-i18n="platform_android_desc">Tải trên Google Play, cho điện thoại và máy tính bảng Android 10 trở lên. Hỗ trợ bút cảm ứng, lưu vào Pictures/Fotolayra hoặc Download/Fotolayra.</p>
+                </div>
+            </div>
+            <p data-i18n="platforms_note">Tài liệu PSD/ORA dùng chung được giữa hai nền tảng. Gói Pro gắn với tài khoản cửa hàng đã mua (Apple ID hoặc tài khoản Google) và không chuyển được giữa iOS và Android.</p>
+        </section>
+
+        <section>
+            <h2 data-i18n="privacy_h2">Quyền Riêng Tư Tóm Tắt</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3 data-i18n="privacy1_title">📱 Ảnh ở lại trên máy</h3>
+                    <p data-i18n="privacy1_desc">Tách lớp, tách nền và nhận dạng chữ chạy ngay trên máy. Ảnh và tài liệu không bao giờ được tải lên máy chủ của chúng tôi.</p>
+                </div>
+                <div class="feature-card">
+                    <h3 data-i18n="privacy2_title">🙅 Không tài khoản, không quảng cáo</h3>
+                    <p data-i18n="privacy2_desc">Không cần đăng ký, không hiển thị quảng cáo, không bán dữ liệu cho bên thứ ba.</p>
+                </div>
+                <div class="feature-card">
+                    <h3 data-i18n="privacy3_title">🔑 Chỉ quyền cần thiết</h3>
+                    <p data-i18n="privacy3_desc">Không dùng camera, micro hay vị trí. Chỉ nhận đúng ảnh và file bạn chọn; thông báo là tuỳ chọn.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 data-i18n="contact_h2">Liên Hệ &amp; Hỗ Trợ</h2>
+            <div class="contact-info">
+                <p data-i18n-html="contact_email"><strong>🐙 GitHub:</strong> <a href="https://github.com/imsuunc/imsuunc.github.io/issues">GitHub Issues</a></p>
+                <p data-i18n-html="contact_support_link"><strong>📞 Trang hỗ trợ:</strong> <a href="support.html">Xem trang hỗ trợ</a></p>
+            </div>
+        </section>
+
+        <section>
+            <h2 data-i18n="docs_h2">Tài Liệu Quan Trọng</h2>
+            <ul style="list-style: none; padding: 0;">
+                <li style="margin: 10px 0;">
+                    <a href="privacy.html" class="nav-button" style="display: inline-block; padding: 10px 20px;" data-i18n="doc_privacy">
+                        🔒 Chính Sách Quyền Riêng Tư
+                    </a>
+                </li>
+                <li style="margin: 10px 0;">
+                    <a href="terms.html" class="nav-button" style="display: inline-block; padding: 10px 20px;" data-i18n="doc_terms">
+                        📋 Điều Khoản Sử Dụng
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>&copy; 2026. All rights reserved.</p>
+            <p style="margin-top: 10px;" data-i18n="footer_updated">Cập nhật lần cuối: 21/11/2026</p>
+        </footer>
+    </div>
+
+    <script>
+        var translations = {
+            page_title: { vi: "Fotolayra - Sửa Ảnh Theo Lớp", en: "Fotolayra - Layer Photo Editor" },
+            back_link: { vi: "← Tất cả ứng dụng", en: "← All apps" },
+
+            hero_title: { vi: "🖼️ Fotolayra - Sửa Ảnh Theo Lớp", en: "🖼️ Fotolayra - Layer Photo Editor" },
+            hero_subtitle: { vi: "Biến mọi ảnh thành các lớp: tách người, vật, chữ và nền để sửa riêng, đặt ảnh vào mockup và lưu thành PSD — ngay trên iPhone, iPad và Android", en: "Turn any photo into layers: split out people, objects, text and background to edit on their own, drop photos into mockups and save as PSD — right on iPhone, iPad and Android" },
+
+            nav_support: { vi: "📞 Hỗ Trợ", en: "📞 Support" },
+            nav_privacy: { vi: "🔒 Quyền Riêng Tư", en: "🔒 Privacy" },
+            nav_terms: { vi: "📋 Điều Khoản", en: "📋 Terms" },
+
+            about_h2: { vi: "Về Ứng Dụng", en: "About the App" },
+            about_p: { vi: "<strong>Fotolayra</strong> là trình sửa ảnh theo lớp cho iPhone, iPad và điện thoại, máy tính bảng Android. Một chạm tách từng người, từng vật thành lớp riêng, biến chữ trong ảnh thành lớp chữ gõ lại được và dựng lại phần nền phía sau, tất cả xử lý ngay trên máy. Mỗi ảnh là một tài liệu nhiều lớp (ảnh, chữ, hình, lớp tô màu và lớp điều chỉnh) mà bạn sắp xếp, tạo mặt nạ và sửa lại bất cứ lúc nào, rồi mang sang máy tính dưới dạng file PSD hoặc ORA giữ nguyên lớp. Không quảng cáo, không cần tài khoản.", en: "<strong>Fotolayra</strong> is a layer photo editor for iPhone, iPad and Android phones and tablets. One tap gives every person and object its own layer, turns the text in the photo into live text you can retype, and rebuilds the background behind them, all on your device. Every photo becomes a layered document (image, text, shape, fill and adjustment layers) that you can arrange, mask and re-edit at any time, then take to your computer as a layered PSD or ORA file. No ads, no account." },
+            status_soon: { vi: "🚀 Sắp ra mắt trên App Store và Google Play", en: "🚀 Coming soon on the App Store and Google Play" },
+
+            features_h2: { vi: "Tính Năng Nổi Bật", en: "Key Features" },
+
+            feature1_title: { vi: "🪄 Tách Lớp Ảnh", en: "🪄 Photo to Layers" },
+            feature1_desc: { vi: "Một chạm tách mỗi người, thú cưng hay đồ vật thành lớp riêng; chữ trong ảnh thành lớp chữ gõ lại được; phần nền phía sau được dựng lại", en: "One tap gives each person, pet or object its own layer; text in the photo becomes live, retypable text; the background behind them is rebuilt" },
+
+            feature2_title: { vi: "📂 PSD & ORA Hai Chiều", en: "📂 PSD & ORA Both Ways" },
+            feature2_desc: { vi: "Mở file PSD, ORA giữ nguyên nhóm, mặt nạ và tên lớp, sửa trên điện thoại rồi lưu lại đúng định dạng", en: "Open PSD and ORA files with groups, masks and layer names intact, edit on your phone and save them back in the same format" },
+
+            feature3_title: { vi: "🖼️ Mockup", en: "🖼️ Mockups" },
+            feature3_desc: { vi: "Đặt ảnh vào màn hình, tranh in hay mẫu có sẵn theo đúng phối cảnh; làm cả bộ ảnh, mỗi ảnh một mockup", en: "Place photos onto screens, prints or templates in perspective; run a whole set, one mockup per photo" },
+
+            feature4_title: { vi: "🧩 Lớp & Mặt Nạ", en: "🧩 Layers & Masks" },
+            feature4_desc: { vi: "Lớp ảnh, chữ, hình, vector, lớp điều chỉnh; nhóm lồng nhau, clipping mask, 16 chế độ hoà trộn và hiệu ứng lớp", en: "Image, text, shape, vector and adjustment layers; nested groups, clipping masks, 16 blend modes and layer styles" },
+
+            feature5_title: { vi: "✂️ Vùng Chọn", en: "✂️ Selections" },
+            feature5_desc: { vi: "Chọn khung, lasso, đũa thần, chọn nhanh và chọn chủ thể ngay trên máy; tinh chỉnh cạnh và lấp từ vùng xung quanh", en: "Marquees, lasso, magic wand, quick selection and on-device Select Subject; refine edge and Surround Fill" },
+
+            feature6_title: { vi: "🩹 Retouch & Vẽ", en: "🩹 Retouch & Paint" },
+            feature6_desc: { vi: "Hàn điểm, con dấu sao chép, hoá lỏng, làm sáng/tối, cọ vẽ, gradient; hỗ trợ lực nhấn Apple Pencil trên iPad và bút cảm ứng trên Android", en: "Spot healing, clone stamp, liquify, dodge/burn, brushes and gradients; pressure from Apple Pencil on iPad and styluses on Android" },
+
+            feature7_title: { vi: "🎨 Bộ Lọc Trực Tiếp", en: "🎨 Live Filters" },
+            feature7_desc: { vi: "77 điều chỉnh và bộ lọc như Levels, Curves, Gradient Map, LUT 3D — luôn sửa, ẩn hoặc xoá lại được", en: "77 adjustments and filters such as Levels, Curves, Gradient Map and 3D LUT — always editable, hideable or removable" },
+
+            feature8_title: { vi: "⚡ Chỉnh Hàng Loạt & Mẫu", en: "⚡ Batch Edit & Templates" },
+            feature8_desc: { vi: "Lưu một phong cách thành công thức để áp cho cả bộ ảnh; mẫu nhiều lớp cho cưới, chân dung và sản phẩm", en: "Save a look as a recipe and apply it to a whole shoot; layered templates for weddings, portraits and products" },
+
+            feature9_title: { vi: "💎 Fotolayra Pro", en: "💎 Fotolayra Pro" },
+            feature9_desc: { vi: "Gói tháng/năm tuỳ chọn: tách nền không giới hạn, xuất PSD/ORA giữ lớp và bỏ hình mờ khi xuất. Các công cụ chỉnh sửa còn lại đều miễn phí", en: "Optional monthly/yearly plan: unlimited Cutout, layered PSD/ORA export and no export watermark. All other editing tools are free" },
+            platforms_h2: { vi: "Nền Tảng", en: "Platforms" },
+            platform_ios_title: { vi: "🍎 iPhone & iPad", en: "🍎 iPhone & iPad" },
+            platform_ios_desc: { vi: "Tải trên App Store. Bảng Lớp cố định bên cạnh trên iPad, hỗ trợ lực nhấn Apple Pencil, lưu vào Ảnh hoặc Tệp.", en: "On the App Store. A docked Layers panel on iPad, Apple Pencil pressure, save to Photos or Files." },
+            platform_android_title: { vi: "🤖 Android", en: "🤖 Android" },
+            platform_android_desc: { vi: "Tải trên Google Play, cho điện thoại và máy tính bảng Android 10 trở lên. Hỗ trợ bút cảm ứng, lưu vào Pictures/Fotolayra hoặc Download/Fotolayra.", en: "On Google Play, for Android 10+ phones and tablets. Stylus support, saves to Pictures/Fotolayra or Download/Fotolayra." },
+            platforms_note: { vi: "Tài liệu PSD/ORA dùng chung được giữa hai nền tảng. Gói Pro gắn với tài khoản cửa hàng đã mua (Apple ID hoặc tài khoản Google) và không chuyển được giữa iOS và Android.", en: "PSD/ORA documents move freely between the two platforms. Pro is tied to the store account that bought it (Apple ID or Google account) and does not carry over between iOS and Android." },
+            privacy_h2: { vi: "Quyền Riêng Tư Tóm Tắt", en: "Privacy at a Glance" },
+            privacy1_title: { vi: "📱 Ảnh ở lại trên máy", en: "📱 Photos stay on your device" },
+            privacy1_desc: { vi: "Tách lớp, tách nền và nhận dạng chữ chạy ngay trên máy. Ảnh và tài liệu không bao giờ được tải lên máy chủ của chúng tôi.", en: "Photo to Layers, Cutout and text recognition run on-device. Your photos and documents are never uploaded to our servers." },
+            privacy2_title: { vi: "🙅 Không tài khoản, không quảng cáo", en: "🙅 No account, no ads" },
+            privacy2_desc: { vi: "Không cần đăng ký, không hiển thị quảng cáo, không bán dữ liệu cho bên thứ ba.", en: "No sign-up, no ads, and no data sold to third parties." },
+            privacy3_title: { vi: "🔑 Chỉ quyền cần thiết", en: "🔑 Only the permissions it needs" },
+            privacy3_desc: { vi: "Không dùng camera, micro hay vị trí. Chỉ nhận đúng ảnh và file bạn chọn; thông báo là tuỳ chọn.", en: "No camera, microphone or location. The App only receives the photos and files you pick; notifications are optional." },
+
+            contact_h2: { vi: "Liên Hệ & Hỗ Trợ", en: "Contact & Support" },
+            contact_email: { vi: '<strong>🐙 GitHub:</strong> <a href="https://github.com/imsuunc/imsuunc.github.io/issues">GitHub Issues</a>', en: '<strong>🐙 GitHub:</strong> <a href="https://github.com/imsuunc/imsuunc.github.io/issues">GitHub Issues</a>' },
+            contact_support_link: { vi: '<strong>📞 Trang hỗ trợ:</strong> <a href="support.html">Xem trang hỗ trợ</a>', en: '<strong>📞 Support page:</strong> <a href="support.html">View support page</a>' },
+
+            docs_h2: { vi: "Tài Liệu Quan Trọng", en: "Important Documents" },
+            doc_privacy: { vi: "🔒 Chính Sách Quyền Riêng Tư", en: "🔒 Privacy Policy" },
+            doc_terms: { vi: "📋 Điều Khoản Sử Dụng", en: "📋 Terms of Use" },
+            footer_updated: { vi: "Cập nhật lần cuối: 21/11/2026", en: "Last updated: Nov 21, 2026" }
+        };
+
+        function setLang(lang) {
+            document.querySelectorAll('[data-i18n]').forEach(function (el) {
+                var key = el.getAttribute('data-i18n');
+                var entry = translations[key];
+                if (entry && entry[lang] !== undefined) { el.textContent = entry[lang]; }
+            });
+            document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
+                var key = el.getAttribute('data-i18n-html');
+                var entry = translations[key];
+                if (entry && entry[lang] !== undefined) { el.innerHTML = entry[lang]; }
+            });
+            document.documentElement.setAttribute('lang', lang);
+            document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            try { localStorage.setItem('lang', lang); } catch (e) {}
+        }
+        var savedLang = 'vi';
+        try { savedLang = localStorage.getItem('lang') || 'vi'; } catch (e) {}
+        setLang(savedLang);
+    </script>
+</body>
+</html>

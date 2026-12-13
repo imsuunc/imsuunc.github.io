@@ -4,8 +4,8 @@
 
 Chúng tôi luôn sẵn sàng hỗ trợ bạn! Nếu bạn có câu hỏi, gặp vấn đề hoặc cần trợ giúp, vui lòng liên hệ với chúng tôi qua các kênh sau:
 
-### 📧 Email
-**iamsuunc@gmail.com**
+### 🐙 GitHub
+[GitHub Issues](https://github.com/imsuunc/imsuunc.github.io/issues)
 
 Thời gian phản hồi: Trong vòng 24-48 giờ làm việc
 
@@ -39,7 +39,7 @@ Thời gian phản hồi: Trong vòng 24-48 giờ làm việc
 
 ## Báo Lỗi
 
-Nếu bạn gặp lỗi trong quá trình sử dụng, vui lòng gửi email cho chúng tôi kèm theo:
+Nếu bạn gặp lỗi trong quá trình sử dụng, vui lòng gửi phản hồi cho chúng tôi qua GitHub kèm theo:
 - Mô tả chi tiết lỗi
 - Phiên bản ứng dụng (xem trong Cài đặt > Thông tin)
 - Phiên bản iOS
@@ -49,7 +49,7 @@ Nếu bạn gặp lỗi trong quá trình sử dụng, vui lòng gửi email cho
 
 ## Góp Ý & Đề Xuất Tính Năng
 
-Chúng tôi rất mong nhận được ý kiến đóng góp từ bạn! Hãy gửi email cho chúng tôi với:
+Chúng tôi rất mong nhận được ý kiến đóng góp từ bạn! Hãy gửi cho chúng tôi qua GitHub với:
 - Tính năng bạn muốn thêm vào
 - Cải tiến giao diện
 - Bất kỳ ý tưởng nào khác
@@ -60,8 +60,7 @@ Chúng tôi rất mong nhận được ý kiến đóng góp từ bạn! Hãy g�
 
 - [Chính Sách Quyền Riêng Tư](calendar.md)
 - [Điều Khoản Sử Dụng](terms.md)
-- **Website:** https://imsuunc.github.io
-- **Email:** iamsuunc@gmail.com
+- **GitHub:** [GitHub Issues](https://github.com/imsuunc/imsuunc.github.io/issues)
 
 ---
 

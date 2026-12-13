@@ -1,6 +1,6 @@
-# 👨‍💻 IMSUUNC DEVELOPER
+# 👨‍💻 Mobile Developer
 
-Xin chào! Tôi là **IMSUUNC**, một nhà phát triển ứng dụng độc lập, tập trung vào việc xây dựng các ứng dụng **tiện ích, đơn giản, hiệu quả và tối ưu cho người dùng Việt Nam**.
+Xin chào! Tôi là một nhà phát triển ứng dụng độc lập, tập trung vào việc xây dựng các ứng dụng **tiện ích, đơn giản, hiệu quả và tối ưu cho nhiều người dùng**.
 
 ---
 
@@ -29,15 +29,6 @@ Xin chào! Tôi là **IMSUUNC**, một nhà phát triển ứng dụng độc l�
 > Các URL `privacy.html` / `terms.html` / `support.html` ở gốc domain giữ nguyên vị trí
 > (đã khai báo trên App Store Connect từ trước) — không di chuyển hay đổi tên.
 
-### 🧭 Phong Thủy - La Bàn, Xem Tuổi
-Tra cứu phong thủy cá nhân theo ngày sinh: cung mệnh, hướng nhà, ngày tốt, tuổi hợp, la bàn phong thủy. (Sắp ra mắt trên App Store)
-
-📄 Trang quan trọng:
-- [Trang chủ](https://imsuunc.github.io/phong-thuy/)
-- [Hỗ trợ](https://imsuunc.github.io/phong-thuy/support.html)
-- [Chính sách quyền riêng tư](https://imsuunc.github.io/phong-thuy/privacy.html)
-- [Điều khoản sử dụng](https://imsuunc.github.io/phong-thuy/terms.html)
-
 ### 🎬 Vivis - Chỉnh Sửa Video & Slideshow
 Dựng video, ghép ảnh thành slideshow ngay trên điện thoại: cắt ghép, hiệu ứng chuyển cảnh, sticker động, chữ đẹp, xuất video chất lượng cao. (Sắp ra mắt trên App Store & Google Play)
 
@@ -54,7 +45,7 @@ Dựng video, ghép ảnh thành slideshow ngay trên điện thoại: cắt gh�
 `index.html` ở gốc domain là trang **hub**: giới thiệu nhà phát triển và liệt kê tất cả
 ứng dụng, mỗi ứng dụng là một thẻ dẫn tới trang riêng của nó.
 
-Mỗi ứng dụng có một thư mục con riêng (vd. `/phong-thuy/`, `/lich-van-nien/`) chứa
+Mỗi ứng dụng có một thư mục con riêng (vd. `/lich-van-nien/`) chứa
 `index.html`, `privacy.html`, `terms.html`, `support.html` của app đó. Riêng ứng dụng đầu
 tiên (Lịch Vạn Niên) vẫn giữ `privacy.html` / `terms.html` / `support.html` ở **gốc domain**
 (không phải trong `/lich-van-nien/`) vì các URL này đã khai báo trên App Store Connect từ
@@ -66,9 +57,6 @@ thư mục hay URL nào của các app khác.
 
 ---
 
-## 📧 Liên hệ
+## 🐙 Liên hệ
 
-**Email:** iamsuunc@gmail.com  
-**Website:** https://imsuunc.github.io
-
----
+[GitHub](https://github.com/imsuunc)
