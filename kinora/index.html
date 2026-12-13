@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n-html="title">Kinora Studio - Dựng Phim</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #e4e4e7;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #1f1f2e;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: #8b9cff;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #a1a1aa;
+            font-size: 1.1em;
+        }
+
+        .lang-toggle {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .lang-toggle button {
+            background: #2a2a3e;
+            color: #a1a1aa;
+            border: 1px solid #3f3f5a;
+            padding: 6px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.85em;
+            transition: all 0.2s;
+        }
+
+        .lang-toggle button.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-color: transparent;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 30px 0;
+        }
+
+        .nav-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: inline-block;
+        }
+
+        .nav-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        section {
+            margin: 30px 0;
+        }
+
+        h2 {
+            color: #8b9cff;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+            border-bottom: 2px solid #8b9cff;
+            padding-bottom: 10px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .feature-card {
+            background: #2a2a3e;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #8b9cff;
+        }
+
+        .feature-card h3 {
+            color: #8b9cff;
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            background: #2a2a3e;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .contact-info a {
+            color: #8b9cff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .status-badge {
+            display: inline-block;
+            margin: 20px 0;
+            background: rgba(139, 156, 255, 0.15);
+            border: 1px dashed #8b9cff;
+            color: #a1a1aa;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 0.95em;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #3f3f5a;
+            color: #a1a1aa;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            nav {
+                flex-direction: column;
+            }
+
+            .nav-button {
+                width: 100%;
+                text-align: center;
+            }
+        }
+        ul.doc { padding-left: 22px; }
+        ul.doc li { margin: 6px 0; }
+        p { margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="../index.html" style="color: #8b9cff; text-decoration: none; font-weight: 500;" data-i18n-html="t0">← Tất cả ứng dụng</a>
+        <header style="margin-top: 20px;">
+            <h1 data-i18n-html="t1">🎞️ Kinora Studio - Dựng Phim</h1>
+            <p class="subtitle" data-i18n-html="t2">Cắt ghép video trên timeline nhiều track, chỉnh màu, thêm chuyển động và phụ đề — ngay trên iPhone, iPad và Android</p>
+            <div class="lang-toggle">
+                <button type="button" id="btn-vi" onclick="setLang('vi')">VI</button>
+                <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+            </div>
+        </header>
+
+        <nav>
+            <a href="support.html" class="nav-button" data-i18n-html="t3">📞 Hỗ Trợ</a>
+            <a href="privacy.html" class="nav-button" data-i18n-html="t4">🔒 Quyền Riêng Tư</a>
+            <a href="terms.html" class="nav-button" data-i18n-html="t5">📋 Điều Khoản</a>
+        </nav>
+
+        <section>
+            <h2 data-i18n-html="t8">Về Ứng Dụng</h2>
+            <p data-i18n-html="t6"><strong>Kinora Studio</strong> là ứng dụng dựng phim cho điện thoại và máy tính bảng. Cắt ghép video trên timeline nhiều track, chỉnh màu một chạm hoặc chi tiết từng thông số, thêm chuyển động cho mọi layer và xuất video không watermark. Không cần tài khoản, video nằm lại trên máy bạn.</p>
+            <span class="status-badge" data-i18n-html="t7">🚀 Sắp ra mắt trên App Store và Google Play</span>
+        </section>
+
+        <section>
+            <h2 data-i18n-html="t25">Tính Năng Nổi Bật</h2>
+            <div class="feature-grid"><div class="feature-card"><h3 data-i18n-html="t9">🎬 Timeline Thật</h3><p data-i18n-html="t10">Video, âm thanh, chữ và phụ đề trên từng track; kéo, trim, chụm để zoom; đặt điểm chính xác tới từng khung hình; undo và tự lưu</p></div><div class="feature-card"><h3 data-i18n-html="t11">🎨 Chỉnh Màu</h3><p data-i18n-html="t12">20 bộ lọc màu một chạm; cân bằng trắng, curves, color wheels, HSL, vignette; hiệu ứng có keyframe</p></div><div class="feature-card"><h3 data-i18n-html="t13">✨ Chuyển Động</h3><p data-i18n-html="t14">21 hoạt ảnh vào, ra và lặp cho mọi layer; chuyển cảnh giữa các clip</p></div><div class="feature-card"><h3 data-i18n-html="t15">⚡ Tốc Độ</h3><p data-i18n-html="t16">0,1× đến 10×, tua ngược, speed ramp có sẵn, đóng băng khung hình</p></div><div class="feature-card"><h3 data-i18n-html="t17">🔤 Chữ & Phụ Đề</h3><p data-i18n-html="t18">Tiêu đề, lower third, chữ chạy, phụ đề động nhiều kiểu, nhãn dán và emoji</p></div><div class="feature-card"><h3 data-i18n-html="t19">🎧 Âm Thanh</h3><p data-i18n-html="t20">19 hiệu ứng âm thanh có sẵn, fade, chuẩn hoá độ lớn và mixer nhiều track</p></div><div class="feature-card"><h3 data-i18n-html="t21">📐 Mẫu & Xuất Video</h3><p data-i18n-html="t22">Mẫu vlog, quảng cáo, story, hướng dẫn, điện ảnh; xuất miễn phí tới 1080p 60 fps, không watermark</p></div><div class="feature-card"><h3 data-i18n-html="t23">💎 Kinora Pro</h3><p data-i18n-html="t24">Gói tháng/năm tuỳ chọn: xuất tới 4K, ProRes, DNxHR, APV, MXF, phụ đề tự động, đọc văn bản thành tiếng, xoá đoạn lặng và từ đệm</p></div></div>
+        </section>
+
+        <section>
+            <h2 data-i18n-html="t30">Nền Tảng</h2>
+            <div class="feature-grid"><div class="feature-card"><h3 data-i18n-html="t26">🍎 iPhone &amp; iPad</h3><p data-i18n-html="t27">iOS 17 trở lên, bố cục riêng cho điện thoại và máy tính bảng.</p></div><div class="feature-card"><h3 data-i18n-html="t28">🤖 Android</h3><p data-i18n-html="t29">Điện thoại và máy tính bảng Android 8.0 trở lên.</p></div></div>
+        </section>
+
+        <section>
+            <h2 data-i18n-html="t33">Liên Hệ</h2>
+            <div class="contact-info"><p data-i18n-html="t31"><strong>🐙 GitHub:</strong> <a href="https://github.com/imsuunc/imsuunc.github.io/issues" style="color:#8b9cff">GitHub Issues</a></p><p data-i18n-html="t32"><strong>📞 Trang hỗ trợ:</strong> <a href="support.html">Xem trang hỗ trợ</a></p></div>
+        </section>
+        <footer>
+            <p>&copy; 2026. All rights reserved.</p>
+            <p data-i18n-html="t35">Cập nhật lần cuối: 13/12/2026</p>
+        </footer>
+    </div>
+
+    <script>
+        var translations = {
+            "t0": {
+                        "vi": "← Tất cả ứng dụng",
+                        "en": "← All apps"
+            },
+            "t1": {
+                        "vi": "🎞️ Kinora Studio - Dựng Phim",
+                        "en": "🎞️ Kinora Studio - Video Editor"
+            },
+            "t2": {
+                        "vi": "Cắt ghép video trên timeline nhiều track, chỉnh màu, thêm chuyển động và phụ đề — ngay trên iPhone, iPad và Android",
+                        "en": "Cut on a multi-track timeline, grade color, add motion and captions — right on iPhone, iPad and Android"
+            },
+            "t3": {
+                        "vi": "📞 Hỗ Trợ",
+                        "en": "📞 Support"
+            },
+            "t4": {
+                        "vi": "🔒 Quyền Riêng Tư",
+                        "en": "🔒 Privacy"
+            },
+            "t5": {
+                        "vi": "📋 Điều Khoản",
+                        "en": "📋 Terms"
+            },
+            "t6": {
+                        "vi": "<strong>Kinora Studio</strong> là ứng dụng dựng phim cho điện thoại và máy tính bảng. Cắt ghép video trên timeline nhiều track, chỉnh màu một chạm hoặc chi tiết từng thông số, thêm chuyển động cho mọi layer và xuất video không watermark. Không cần tài khoản, video nằm lại trên máy bạn.",
+                        "en": "<strong>Kinora Studio</strong> is a video editor for phones and tablets. Cut on a multi-track timeline, grade in one tap or with full color tools, animate any layer and export without a watermark. No account needed, and your videos stay on your device."
+            },
+            "t7": {
+                        "vi": "🚀 Sắp ra mắt trên App Store và Google Play",
+                        "en": "🚀 Coming soon on the App Store and Google Play"
+            },
+            "t8": {
+                        "vi": "Về Ứng Dụng",
+                        "en": "About the App"
+            },
+            "t9": {
+                        "vi": "🎬 Timeline Thật",
+                        "en": "🎬 A Real Timeline"
+            },
+            "t10": {
+                        "vi": "Video, âm thanh, chữ và phụ đề trên từng track; kéo, trim, chụm để zoom; đặt điểm chính xác tới từng khung hình; undo và tự lưu",
+                        "en": "Video, audio, titles and captions on separate tracks; drag, trim, pinch to zoom; frame-accurate timecode; undo and auto-save"
+            },
+            "t11": {
+                        "vi": "🎨 Chỉnh Màu",
+                        "en": "🎨 Color"
+            },
+            "t12": {
+                        "vi": "20 bộ lọc màu một chạm; cân bằng trắng, curves, color wheels, HSL, vignette; hiệu ứng có keyframe",
+                        "en": "20 one-tap looks; white balance, curves, color wheels, HSL, vignette; keyframed effects"
+            },
+            "t13": {
+                        "vi": "✨ Chuyển Động",
+                        "en": "✨ Motion"
+            },
+            "t14": {
+                        "vi": "21 hoạt ảnh vào, ra và lặp cho mọi layer; chuyển cảnh giữa các clip",
+                        "en": "21 in, out and loop animations for any layer; transitions between clips"
+            },
+            "t15": {
+                        "vi": "⚡ Tốc Độ",
+                        "en": "⚡ Speed"
+            },
+            "t16": {
+                        "vi": "0,1× đến 10×, tua ngược, speed ramp có sẵn, đóng băng khung hình",
+                        "en": "0.1× to 10×, reverse, ready-made speed ramps, freeze frames"
+            },
+            "t17": {
+                        "vi": "🔤 Chữ & Phụ Đề",
+                        "en": "🔤 Titles & Captions"
+            },
+            "t18": {
+                        "vi": "Tiêu đề, lower third, chữ chạy, phụ đề động nhiều kiểu, nhãn dán và emoji",
+                        "en": "Titles, lower thirds, rolling text, animated captions, stickers and emoji"
+            },
+            "t19": {
+                        "vi": "🎧 Âm Thanh",
+                        "en": "🎧 Sound"
+            },
+            "t20": {
+                        "vi": "19 hiệu ứng âm thanh có sẵn, fade, chuẩn hoá độ lớn và mixer nhiều track",
+                        "en": "19 built-in sound effects, fades, loudness and a multi-track mixer"
+            },
+            "t21": {
+                        "vi": "📐 Mẫu & Xuất Video",
+                        "en": "📐 Templates & Export"
+            },
+            "t22": {
+                        "vi": "Mẫu vlog, quảng cáo, story, hướng dẫn, điện ảnh; xuất miễn phí tới 1080p 60 fps, không watermark",
+                        "en": "Templates for vlogs, promos, stories, tutorials and cinema; free export up to 1080p 60 fps, no watermark"
+            },
+            "t23": {
+                        "vi": "💎 Kinora Pro",
+                        "en": "💎 Kinora Pro"
+            },
+            "t24": {
+                        "vi": "Gói tháng/năm tuỳ chọn: xuất tới 4K, ProRes, DNxHR, APV, MXF, phụ đề tự động, đọc văn bản thành tiếng, xoá đoạn lặng và từ đệm",
+                        "en": "Optional monthly/yearly plan: export up to 4K, ProRes, DNxHR, APV, MXF, auto captions, narration, pause and filler-word removal"
+            },
+            "t25": {
+                        "vi": "Tính Năng Nổi Bật",
+                        "en": "Key Features"
+            },
+            "t26": {
+                        "vi": "🍎 iPhone &amp; iPad",
+                        "en": "🍎 iPhone &amp; iPad"
+            },
+            "t27": {
+                        "vi": "iOS 17 trở lên, bố cục riêng cho điện thoại và máy tính bảng.",
+                        "en": "iOS 17 or later, with separate layouts for phone and tablet."
+            },
+            "t28": {
+                        "vi": "🤖 Android",
+                        "en": "🤖 Android"
+            },
+            "t29": {
+                        "vi": "Điện thoại và máy tính bảng Android 8.0 trở lên.",
+                        "en": "Phones and tablets running Android 8.0 or later."
+            },
+            "t30": {
+                        "vi": "Nền Tảng",
+                        "en": "Platforms"
+            },
+            "t31": {
+                        "vi": "<strong>🐙 GitHub:</strong> <a href=\"https://github.com/imsuunc/imsuunc.github.io/issues\" style=\"color:#8b9cff\">GitHub Issues</a>",
+                        "en": "<strong>🐙 GitHub:</strong> <a href=\"https://github.com/imsuunc/imsuunc.github.io/issues\" style=\"color:#8b9cff\">GitHub Issues</a>"
+            },
+            "t32": {
+                        "vi": "<strong>📞 Trang hỗ trợ:</strong> <a href=\"support.html\">Xem trang hỗ trợ</a>",
+                        "en": "<strong>📞 Support page:</strong> <a href=\"support.html\">View support page</a>"
+            },
+            "t33": {
+                        "vi": "Liên Hệ",
+                        "en": "Contact"
+            },
+            "title": {
+                        "vi": "Kinora Studio - Dựng Phim",
+                        "en": "Kinora Studio - Video Editor"
+            },
+            "t35": {
+                        "vi": "Cập nhật lần cuối: 13/12/2026",
+                        "en": "Last updated: Dec 13, 2026"
+            }
+};
+
+        function setLang(lang) {
+            document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
+                var entry = translations[el.getAttribute('data-i18n-html')];
+                if (entry) { el.innerHTML = entry[lang]; }
+            });
+            document.documentElement.setAttribute('lang', lang);
+            document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            try { localStorage.setItem('lang', lang); } catch (e) {}
+        }
+        var savedLang = 'vi';
+        try { savedLang = localStorage.getItem('lang') || 'vi'; } catch (e) {}
+        setLang(savedLang);
+    </script>
+</body>
+</html>

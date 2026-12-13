@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n-html="title">Chính Sách Quyền Riêng Tư - Kinora Studio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #e4e4e7;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #1f1f2e;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: #8b9cff;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #a1a1aa;
+            font-size: 1.1em;
+        }
+
+        .lang-toggle {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .lang-toggle button {
+            background: #2a2a3e;
+            color: #a1a1aa;
+            border: 1px solid #3f3f5a;
+            padding: 6px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.85em;
+            transition: all 0.2s;
+        }
+
+        .lang-toggle button.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-color: transparent;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 30px 0;
+        }
+
+        .nav-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: inline-block;
+        }
+
+        .nav-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        section {
+            margin: 30px 0;
+        }
+
+        h2 {
+            color: #8b9cff;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+            border-bottom: 2px solid #8b9cff;
+            padding-bottom: 10px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .feature-card {
+            background: #2a2a3e;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #8b9cff;
+        }
+
+        .feature-card h3 {
+            color: #8b9cff;
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            background: #2a2a3e;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .contact-info a {
+            color: #8b9cff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .status-badge {
+            display: inline-block;
+            margin: 20px 0;
+            background: rgba(139, 156, 255, 0.15);
+            border: 1px dashed #8b9cff;
+            color: #a1a1aa;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 0.95em;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #3f3f5a;
+            color: #a1a1aa;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            nav {
+                flex-direction: column;
+            }
+
+            .nav-button {
+                width: 100%;
+                text-align: center;
+            }
+        }
+        ul.doc { padding-left: 22px; }
+        ul.doc li { margin: 6px 0; }
+        p { margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" style="color: #8b9cff; text-decoration: none; font-weight: 500;" data-i18n-html="t0">← Quay lại trang Kinora Studio</a>
+        <header style="margin-top: 20px;">
+            <h1 data-i18n-html="t1">🔒 Chính Sách Quyền Riêng Tư</h1>
+            <p class="subtitle" data-i18n-html="t2">Kinora Studio - Dựng Phim</p>
+            <div class="lang-toggle">
+                <button type="button" id="btn-vi" onclick="setLang('vi')">VI</button>
+                <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+            </div>
+        </header>
+
+        <section>
+            <h2 data-i18n-html="t4">1. Tóm tắt</h2>
+            <p data-i18n-html="t3">Kinora Studio ("Ứng dụng") không cần tài khoản, không hiển thị quảng cáo, không dùng công cụ phân tích hay theo dõi. Chúng tôi không thu thập dữ liệu cá nhân của bạn.</p>
+        </section>
+
+        <section>
+            <h2 data-i18n-html="t7">2. Video, ảnh và âm thanh</h2>
+            <p data-i18n-html="t5">Nội dung bạn nhập vào và các project được lưu và xử lý ngay trên máy, kể cả các công cụ AI. Chúng không được gửi lên máy chủ của chúng tôi. Nội dung chỉ rời khỏi máy khi bạn chủ động chia sẻ hoặc lưu sang dịch vụ khác.</p>
+            <p data-i18n-html="t6">Bản sao lưu thiết bị của Apple hoặc Google (nếu bạn bật) có thể bao gồm dữ liệu của Ứng dụng.</p>
+        </section>
+
+        <section>
+            <h2 data-i18n-html="t11">3. Quyền truy cập</h2>
+            <ul class="doc"><li data-i18n-html="t8"><strong>Ảnh/Tệp:</strong> để nhập nội dung bạn chọn và lưu video đã xuất.</li><li data-i18n-html="t9"><strong>Micro (iOS):</strong> chỉ khi bạn yêu cầu ghi âm lồng tiếng.</li><li data-i18n-html="t10"><strong>Thông báo, chạy nền và rung (Android):</strong> để hiện tiến độ xuất video và phản hồi khi thao tác.</li></ul>
+        </section>
+
+        <section>
+            <h2 data-i18n-html="t14">4. Kết nối mạng</h2>
+            <ul class="doc"><li data-i18n-html="t12">Tải model AI từ Hugging Face khi bạn yêu cầu. Máy chủ của họ nhận thông tin kỹ thuật thông thường như địa chỉ IP, theo <a href="https://huggingface.co/privacy" style="color:#8b9cff">chính sách của Hugging Face</a>.</li><li data-i18n-html="t13">Mua và khôi phục gói Kinora Pro qua App Store hoặc Google Play. Apple/Google xử lý thanh toán; chúng tôi không nhận thông tin thẻ.</li></ul>
+        </section>
+
+        <section>
+            <h2 data-i18n-html="t16">5. Trẻ em, xoá dữ liệu và thay đổi</h2>
+            <p data-i18n-html="t15">Ứng dụng không chủ đích thu thập dữ liệu của bất kỳ ai, gồm cả trẻ em. Xoá Ứng dụng sẽ xoá dữ liệu Ứng dụng lưu trên máy (bản sao lưu và file bạn đã xuất không bị ảnh hưởng). Thay đổi của chính sách này sẽ được đăng tại trang này.</p>
+        </section>
+
+        <section>
+            <h2 data-i18n-html="t19">Liên Hệ</h2>
+            <div class="contact-info"><p data-i18n-html="t17"><strong>🐙 GitHub:</strong> <a href="https://github.com/imsuunc/imsuunc.github.io/issues" style="color:#8b9cff">GitHub Issues</a></p><p data-i18n-html="t18"><strong>📞 Trang hỗ trợ:</strong> <a href="support.html">Xem trang hỗ trợ</a></p></div>
+        </section>
+        <footer>
+            <p>&copy; 2026. All rights reserved.</p>
+            <p data-i18n-html="t21">Cập nhật lần cuối: 13/12/2026</p>
+        </footer>
+    </div>
+
+    <script>
+        var translations = {
+            "t0": {
+                        "vi": "← Quay lại trang Kinora Studio",
+                        "en": "← Back to Kinora Studio"
+            },
+            "t1": {
+                        "vi": "🔒 Chính Sách Quyền Riêng Tư",
+                        "en": "🔒 Privacy Policy"
+            },
+            "t2": {
+                        "vi": "Kinora Studio - Dựng Phim",
+                        "en": "Kinora Studio - Video Editor"
+            },
+            "t3": {
+                        "vi": "Kinora Studio (\"Ứng dụng\") không cần tài khoản, không hiển thị quảng cáo, không dùng công cụ phân tích hay theo dõi. Chúng tôi không thu thập dữ liệu cá nhân của bạn.",
+                        "en": "Kinora Studio (the \"App\") needs no account, shows no ads and uses no analytics or tracking tools. We do not collect your personal data."
+            },
+            "t4": {
+                        "vi": "1. Tóm tắt",
+                        "en": "1. Summary"
+            },
+            "t5": {
+                        "vi": "Nội dung bạn nhập vào và các project được lưu và xử lý ngay trên máy, kể cả các công cụ AI. Chúng không được gửi lên máy chủ của chúng tôi. Nội dung chỉ rời khỏi máy khi bạn chủ động chia sẻ hoặc lưu sang dịch vụ khác.",
+                        "en": "The media you import and your projects are stored and processed on your device, including the AI tools. They are not sent to our servers. Content leaves your device only when you share it or save it to another service."
+            },
+            "t6": {
+                        "vi": "Bản sao lưu thiết bị của Apple hoặc Google (nếu bạn bật) có thể bao gồm dữ liệu của Ứng dụng.",
+                        "en": "Apple or Google device backups, if you turn them on, may include the App data."
+            },
+            "t7": {
+                        "vi": "2. Video, ảnh và âm thanh",
+                        "en": "2. Videos, photos and audio"
+            },
+            "t8": {
+                        "vi": "<strong>Ảnh/Tệp:</strong> để nhập nội dung bạn chọn và lưu video đã xuất.",
+                        "en": "<strong>Photos/Files:</strong> to import what you pick and save exported videos."
+            },
+            "t9": {
+                        "vi": "<strong>Micro (iOS):</strong> chỉ khi bạn yêu cầu ghi âm lồng tiếng.",
+                        "en": "<strong>Microphone (iOS):</strong> only when you ask to record a voice-over."
+            },
+            "t10": {
+                        "vi": "<strong>Thông báo, chạy nền và rung (Android):</strong> để hiện tiến độ xuất video và phản hồi khi thao tác.",
+                        "en": "<strong>Notifications, background work and vibration (Android):</strong> to show export progress and give touch feedback."
+            },
+            "t11": {
+                        "vi": "3. Quyền truy cập",
+                        "en": "3. Permissions"
+            },
+            "t12": {
+                        "vi": "Tải model AI từ Hugging Face khi bạn yêu cầu. Máy chủ của họ nhận thông tin kỹ thuật thông thường như địa chỉ IP, theo <a href=\"https://huggingface.co/privacy\" style=\"color:#8b9cff\">chính sách của Hugging Face</a>.",
+                        "en": "Downloading AI models from Hugging Face when you ask. Their servers receive usual technical data such as your IP address, under the <a href=\"https://huggingface.co/privacy\" style=\"color:#8b9cff\">Hugging Face privacy policy</a>."
+            },
+            "t13": {
+                        "vi": "Mua và khôi phục gói Kinora Pro qua App Store hoặc Google Play. Apple/Google xử lý thanh toán; chúng tôi không nhận thông tin thẻ.",
+                        "en": "Buying and restoring Kinora Pro through the App Store or Google Play. Apple/Google process payments; we never receive card details."
+            },
+            "t14": {
+                        "vi": "4. Kết nối mạng",
+                        "en": "4. Network use"
+            },
+            "t15": {
+                        "vi": "Ứng dụng không chủ đích thu thập dữ liệu của bất kỳ ai, gồm cả trẻ em. Xoá Ứng dụng sẽ xoá dữ liệu Ứng dụng lưu trên máy (bản sao lưu và file bạn đã xuất không bị ảnh hưởng). Thay đổi của chính sách này sẽ được đăng tại trang này.",
+                        "en": "The App does not knowingly collect data from anyone, including children. Deleting the App removes its data from your device (backups and files you exported are not affected). Changes to this policy are posted on this page."
+            },
+            "t16": {
+                        "vi": "5. Trẻ em, xoá dữ liệu và thay đổi",
+                        "en": "5. Children, deletion and changes"
+            },
+            "t17": {
+                        "vi": "<strong>🐙 GitHub:</strong> <a href=\"https://github.com/imsuunc/imsuunc.github.io/issues\" style=\"color:#8b9cff\">GitHub Issues</a>",
+                        "en": "<strong>🐙 GitHub:</strong> <a href=\"https://github.com/imsuunc/imsuunc.github.io/issues\" style=\"color:#8b9cff\">GitHub Issues</a>"
+            },
+            "t18": {
+                        "vi": "<strong>📞 Trang hỗ trợ:</strong> <a href=\"support.html\">Xem trang hỗ trợ</a>",
+                        "en": "<strong>📞 Support page:</strong> <a href=\"support.html\">View support page</a>"
+            },
+            "t19": {
+                        "vi": "Liên Hệ",
+                        "en": "Contact"
+            },
+            "title": {
+                        "vi": "Chính Sách Quyền Riêng Tư - Kinora Studio",
+                        "en": "Privacy Policy - Kinora Studio"
+            },
+            "t21": {
+                        "vi": "Cập nhật lần cuối: 13/12/2026",
+                        "en": "Last updated: Dec 13, 2026"
+            }
+};
+
+        function setLang(lang) {
+            document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
+                var entry = translations[el.getAttribute('data-i18n-html')];
+                if (entry) { el.innerHTML = entry[lang]; }
+            });
+            document.documentElement.setAttribute('lang', lang);
+            document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            try { localStorage.setItem('lang', lang); } catch (e) {}
+        }
+        var savedLang = 'vi';
+        try { savedLang = localStorage.getItem('lang') || 'vi'; } catch (e) {}
+        setLang(savedLang);
+    </script>
+</body>
+</html>

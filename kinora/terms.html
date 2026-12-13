@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n-html="title">Điều Khoản Sử Dụng - Kinora Studio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #e4e4e7;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #1f1f2e;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: #8b9cff;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #a1a1aa;
+            font-size: 1.1em;
+        }
+
+        .lang-toggle {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .lang-toggle button {
+            background: #2a2a3e;
+            color: #a1a1aa;
+            border: 1px solid #3f3f5a;
+            padding: 6px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.85em;
+            transition: all 0.2s;
+        }
+
+        .lang-toggle button.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-color: transparent;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 30px 0;
+        }
+
+        .nav-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: inline-block;
+        }
+
+        .nav-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        section {
+            margin: 30px 0;
+        }
+
+        h2 {
+            color: #8b9cff;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+            border-bottom: 2px solid #8b9cff;
+            padding-bottom: 10px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .feature-card {
+            background: #2a2a3e;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #8b9cff;
+        }
+
+        .feature-card h3 {
+            color: #8b9cff;
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            background: #2a2a3e;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .contact-info a {
+            color: #8b9cff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .status-badge {
+            display: inline-block;
+            margin: 20px 0;
+            background: rgba(139, 156, 255, 0.15);
+            border: 1px dashed #8b9cff;
+            color: #a1a1aa;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 0.95em;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #3f3f5a;
+            color: #a1a1aa;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            nav {
+                flex-direction: column;
+            }
+
+            .nav-button {
+                width: 100%;
+                text-align: center;
+            }
+        }
+        ul.doc { padding-left: 22px; }
+        ul.doc li { margin: 6px 0; }
+        p { margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" style="color: #8b9cff; text-decoration: none; font-weight: 500;" data-i18n-html="t0">← Quay lại trang Kinora Studio</a>
+        <header style="margin-top: 20px;">
+            <h1 data-i18n-html="t1">📋 Điều Khoản Sử Dụng</h1>
+            <p class="subtitle" data-i18n-html="t2">Kinora Studio - Dựng Phim</p>
+            <div class="lang-toggle">
+                <button type="button" id="btn-vi" onclick="setLang('vi')">VI</button>
+                <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+            </div>
+        </header>
+
+        <section>
+            <h2 data-i18n-html="t4">1. Chấp nhận điều khoản</h2>
+            <p data-i18n-html="t3">Khi dùng Kinora Studio, bạn đồng ý với các điều khoản này. Trên iOS, <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" style="color:#8b9cff">Thoả thuận cấp phép chuẩn của Apple (EULA)</a> cũng được áp dụng.</p>
+        </section>
+
+        <section>
+            <h2 data-i18n-html="t6">2. Nội dung của bạn</h2>
+            <p data-i18n-html="t5">Video và project bạn tạo thuộc về bạn. Bạn chịu trách nhiệm có quyền sử dụng mọi hình ảnh, âm thanh, khuôn mặt và giọng nói đưa vào, và không dùng Ứng dụng để tạo nội dung vi phạm pháp luật hoặc quyền của người khác.</p>
+        </section>
+
+        <section>
+            <h2 data-i18n-html="t11">3. Kinora Pro</h2>
+            <ul class="doc"><li data-i18n-html="t7">Dựng phim và xuất tới 1080p không cần đăng ký. Kinora Pro mở thêm xuất trên 1080p, codec chuyên nghiệp và công cụ AI.</li><li data-i18n-html="t8">Có gói theo tháng và theo năm; giá hiển thị trong cửa hàng trước khi bạn xác nhận.</li><li data-i18n-html="t9">Gói tự động gia hạn trừ khi bạn huỷ ít nhất 24 giờ trước khi kỳ hiện tại kết thúc. Quản lý hoặc huỷ trong cài đặt tài khoản App Store hoặc Google Play.</li><li data-i18n-html="t10">Hoàn tiền theo chính sách của Apple hoặc Google.</li></ul>
+        </section>
+
+        <section>
+            <h2 data-i18n-html="t13">4. Trách nhiệm</h2>
+            <p data-i18n-html="t12">Ứng dụng được cung cấp "nguyên trạng". Hãy giữ bản gốc của các video quan trọng. Trong phạm vi pháp luật cho phép, chúng tôi không chịu trách nhiệm về mất dữ liệu hay thiệt hại gián tiếp do dùng Ứng dụng.</p>
+        </section>
+
+        <section>
+            <h2 data-i18n-html="t15">5. Thay đổi</h2>
+            <p data-i18n-html="t14">Điều khoản có thể được cập nhật; bản mới nhất được đăng tại trang này.</p>
+        </section>
+
+        <section>
+            <h2 data-i18n-html="t18">Liên Hệ</h2>
+            <div class="contact-info"><p data-i18n-html="t16"><strong>🐙 GitHub:</strong> <a href="https://github.com/imsuunc/imsuunc.github.io/issues" style="color:#8b9cff">GitHub Issues</a></p><p data-i18n-html="t17"><strong>📞 Trang hỗ trợ:</strong> <a href="support.html">Xem trang hỗ trợ</a></p></div>
+        </section>
+        <footer>
+            <p>&copy; 2026. All rights reserved.</p>
+            <p data-i18n-html="t20">Cập nhật lần cuối: 13/12/2026</p>
+        </footer>
+    </div>
+
+    <script>
+        var translations = {
+            "t0": {
+                        "vi": "← Quay lại trang Kinora Studio",
+                        "en": "← Back to Kinora Studio"
+            },
+            "t1": {
+                        "vi": "📋 Điều Khoản Sử Dụng",
+                        "en": "📋 Terms of Use"
+            },
+            "t2": {
+                        "vi": "Kinora Studio - Dựng Phim",
+                        "en": "Kinora Studio - Video Editor"
+            },
+            "t3": {
+                        "vi": "Khi dùng Kinora Studio, bạn đồng ý với các điều khoản này. Trên iOS, <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" style=\"color:#8b9cff\">Thoả thuận cấp phép chuẩn của Apple (EULA)</a> cũng được áp dụng.",
+                        "en": "By using Kinora Studio you agree to these terms. On iOS, <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" style=\"color:#8b9cff\">Apple's standard EULA</a> also applies."
+            },
+            "t4": {
+                        "vi": "1. Chấp nhận điều khoản",
+                        "en": "1. Acceptance"
+            },
+            "t5": {
+                        "vi": "Video và project bạn tạo thuộc về bạn. Bạn chịu trách nhiệm có quyền sử dụng mọi hình ảnh, âm thanh, khuôn mặt và giọng nói đưa vào, và không dùng Ứng dụng để tạo nội dung vi phạm pháp luật hoặc quyền của người khác.",
+                        "en": "The videos and projects you make are yours. You are responsible for having the rights to any footage, audio, faces and voices you use, and must not use the App to create unlawful or infringing content."
+            },
+            "t6": {
+                        "vi": "2. Nội dung của bạn",
+                        "en": "2. Your content"
+            },
+            "t7": {
+                        "vi": "Dựng phim và xuất tới 1080p không cần đăng ký. Kinora Pro mở thêm xuất trên 1080p, codec chuyên nghiệp và công cụ AI.",
+                        "en": "Editing and export up to 1080p need no subscription. Kinora Pro adds export above 1080p, professional codecs and AI tools."
+            },
+            "t8": {
+                        "vi": "Có gói theo tháng và theo năm; giá hiển thị trong cửa hàng trước khi bạn xác nhận.",
+                        "en": "Monthly and yearly plans; the store shows the price before you confirm."
+            },
+            "t9": {
+                        "vi": "Gói tự động gia hạn trừ khi bạn huỷ ít nhất 24 giờ trước khi kỳ hiện tại kết thúc. Quản lý hoặc huỷ trong cài đặt tài khoản App Store hoặc Google Play.",
+                        "en": "The plan renews automatically unless cancelled at least 24 hours before the period ends. Manage or cancel it in your App Store or Google Play account settings."
+            },
+            "t10": {
+                        "vi": "Hoàn tiền theo chính sách của Apple hoặc Google.",
+                        "en": "Refunds follow Apple's or Google's policy."
+            },
+            "t11": {
+                        "vi": "3. Kinora Pro",
+                        "en": "3. Kinora Pro"
+            },
+            "t12": {
+                        "vi": "Ứng dụng được cung cấp \"nguyên trạng\". Hãy giữ bản gốc của các video quan trọng. Trong phạm vi pháp luật cho phép, chúng tôi không chịu trách nhiệm về mất dữ liệu hay thiệt hại gián tiếp do dùng Ứng dụng.",
+                        "en": "The App is provided \"as is\". Keep the originals of important footage. To the extent the law allows, we are not liable for data loss or indirect damages from using the App."
+            },
+            "t13": {
+                        "vi": "4. Trách nhiệm",
+                        "en": "4. Liability"
+            },
+            "t14": {
+                        "vi": "Điều khoản có thể được cập nhật; bản mới nhất được đăng tại trang này.",
+                        "en": "These terms may be updated; the latest version is posted on this page."
+            },
+            "t15": {
+                        "vi": "5. Thay đổi",
+                        "en": "5. Changes"
+            },
+            "t16": {
+                        "vi": "<strong>🐙 GitHub:</strong> <a href=\"https://github.com/imsuunc/imsuunc.github.io/issues\" style=\"color:#8b9cff\">GitHub Issues</a>",
+                        "en": "<strong>🐙 GitHub:</strong> <a href=\"https://github.com/imsuunc/imsuunc.github.io/issues\" style=\"color:#8b9cff\">GitHub Issues</a>"
+            },
+            "t17": {
+                        "vi": "<strong>📞 Trang hỗ trợ:</strong> <a href=\"support.html\">Xem trang hỗ trợ</a>",
+                        "en": "<strong>📞 Support page:</strong> <a href=\"support.html\">View support page</a>"
+            },
+            "t18": {
+                        "vi": "Liên Hệ",
+                        "en": "Contact"
+            },
+            "title": {
+                        "vi": "Điều Khoản Sử Dụng - Kinora Studio",
+                        "en": "Terms of Use - Kinora Studio"
+            },
+            "t20": {
+                        "vi": "Cập nhật lần cuối: 13/12/2026",
+                        "en": "Last updated: Dec 13, 2026"
+            }
+};
+
+        function setLang(lang) {
+            document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
+                var entry = translations[el.getAttribute('data-i18n-html')];
+                if (entry) { el.innerHTML = entry[lang]; }
+            });
+            document.documentElement.setAttribute('lang', lang);
+            document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            try { localStorage.setItem('lang', lang); } catch (e) {}
+        }
+        var savedLang = 'vi';
+        try { savedLang = localStorage.getItem('lang') || 'vi'; } catch (e) {}
+        setLang(savedLang);
+    </script>
+</body>
+</html>

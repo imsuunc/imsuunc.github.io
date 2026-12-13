@@ -29,6 +29,15 @@ Xin chào! Tôi là một nhà phát triển ứng dụng độc lập, tập tr
 > Các URL `privacy.html` / `terms.html` / `support.html` ở gốc domain giữ nguyên vị trí
 > (đã khai báo trên App Store Connect từ trước) — không di chuyển hay đổi tên.
 
+### 🎞️ Kinora Studio - Dựng Phim
+Dựng phim trên timeline nhiều track: cắt ghép, chỉnh màu, chuyển động, phụ đề, xuất video không watermark. (Sắp ra mắt trên App Store & Google Play)
+
+📄 Trang quan trọng:
+- [Trang chủ](https://imsuunc.github.io/kinora/)
+- [Hỗ trợ](https://imsuunc.github.io/kinora/support.html)
+- [Chính sách quyền riêng tư](https://imsuunc.github.io/kinora/privacy.html)
+- [Điều khoản sử dụng](https://imsuunc.github.io/kinora/terms.html)
+
 ### 🎬 Vivis - Chỉnh Sửa Video & Slideshow
 Dựng video, ghép ảnh thành slideshow ngay trên điện thoại: cắt ghép, hiệu ứng chuyển cảnh, sticker động, chữ đẹp, xuất video chất lượng cao. (Sắp ra mắt trên App Store & Google Play)
 
