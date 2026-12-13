@@ -179,6 +179,23 @@
                 text-align: center;
             }
         }
+        .store-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 16px;
+            margin: 20px 0;
+        }
+
+        .store-row img {
+            height: 40px;
+            display: block;
+        }
+
+        .store-row img.play-badge {
+            height: 59px;
+            margin: -9.5px -10px;
+        }
         ul.doc { padding-left: 22px; }
         ul.doc li { margin: 6px 0; }
         p { margin-bottom: 10px; }
@@ -198,12 +215,12 @@
 
         <section>
             <h2 data-i18n-html="t4">1. Tóm tắt</h2>
-            <p data-i18n-html="t3">Kinora Studio ("Ứng dụng") không cần tài khoản, không hiển thị quảng cáo, không dùng công cụ phân tích hay theo dõi. Chúng tôi không thu thập dữ liệu cá nhân của bạn.</p>
+            <p data-i18n-html="t3">Kinora Studio ("Ứng dụng") không cần tài khoản, không hiển thị quảng cáo và không bán dữ liệu của bạn. Ứng dụng dùng Google Analytics for Firebase để thống kê cách sử dụng (xem mục 4).</p>
         </section>
 
         <section>
             <h2 data-i18n-html="t7">2. Video, ảnh và âm thanh</h2>
-            <p data-i18n-html="t5">Nội dung bạn nhập vào và các project được lưu và xử lý ngay trên máy, kể cả các công cụ AI. Chúng không được gửi lên máy chủ của chúng tôi. Nội dung chỉ rời khỏi máy khi bạn chủ động chia sẻ hoặc lưu sang dịch vụ khác.</p>
+            <p data-i18n-html="t5">Nội dung bạn nhập vào và các project được lưu và xử lý ngay trên máy, kể cả các công cụ AI. Chúng không được gửi lên máy chủ của chúng tôi hay tới Firebase Analytics. Nội dung chỉ rời khỏi máy khi bạn chủ động chia sẻ hoặc lưu sang dịch vụ khác.</p>
             <p data-i18n-html="t6">Bản sao lưu thiết bị của Apple hoặc Google (nếu bạn bật) có thể bao gồm dữ liệu của Ứng dụng.</p>
         </section>
 
@@ -213,22 +230,29 @@
         </section>
 
         <section>
-            <h2 data-i18n-html="t14">4. Kết nối mạng</h2>
-            <ul class="doc"><li data-i18n-html="t12">Tải model AI từ Hugging Face khi bạn yêu cầu. Máy chủ của họ nhận thông tin kỹ thuật thông thường như địa chỉ IP, theo <a href="https://huggingface.co/privacy" style="color:#8b9cff">chính sách của Hugging Face</a>.</li><li data-i18n-html="t13">Mua và khôi phục gói Kinora Pro qua App Store hoặc Google Play. Apple/Google xử lý thanh toán; chúng tôi không nhận thông tin thẻ.</li></ul>
+            <h2 data-i18n-html="t17">4. Phân tích sử dụng (Firebase Analytics)</h2>
+            <p data-i18n-html="t12">Ứng dụng dùng Google Analytics for Firebase, dịch vụ của Google, trên iOS và Android để hiểu tính năng nào được dùng và cải thiện Ứng dụng. Dữ liệu được gửi tới Google có thể gồm:</p>
+            <ul class="doc"><li data-i18n-html="t13">Mã định danh ngẫu nhiên của bản cài đặt; trên Android có thể gồm ID quảng cáo nếu cài đặt thiết bị cho phép.</li><li data-i18n-html="t14">Sự kiện sử dụng như mở ứng dụng, phiên làm việc, màn hình, thao tác và giao dịch mua trong ứng dụng.</li><li data-i18n-html="t15">Mẫu máy, phiên bản hệ điều hành, phiên bản ứng dụng, ngôn ngữ và vị trí gần đúng (quốc gia, khu vực) suy ra từ địa chỉ IP.</li></ul>
+            <p data-i18n-html="t16">Dữ liệu này không gồm video, ảnh, âm thanh hay nội dung project của bạn. Google xử lý và lưu giữ theo <a href="https://firebase.google.com/support/privacy" style="color:#8b9cff">chính sách quyền riêng tư của Firebase</a> và <a href="https://policies.google.com/privacy" style="color:#8b9cff">Chính sách quyền riêng tư của Google</a>.</p>
         </section>
 
         <section>
-            <h2 data-i18n-html="t16">5. Trẻ em, xoá dữ liệu và thay đổi</h2>
-            <p data-i18n-html="t15">Ứng dụng không chủ đích thu thập dữ liệu của bất kỳ ai, gồm cả trẻ em. Xoá Ứng dụng sẽ xoá dữ liệu Ứng dụng lưu trên máy (bản sao lưu và file bạn đã xuất không bị ảnh hưởng). Thay đổi của chính sách này sẽ được đăng tại trang này.</p>
+            <h2 data-i18n-html="t21">5. Kết nối mạng</h2>
+            <ul class="doc"><li data-i18n-html="t18">Gửi dữ liệu phân tích tới Firebase Analytics như mô tả ở mục 4.</li><li data-i18n-html="t19">Tải model AI từ Hugging Face khi bạn yêu cầu. Máy chủ của họ nhận thông tin kỹ thuật thông thường như địa chỉ IP, theo <a href="https://huggingface.co/privacy" style="color:#8b9cff">chính sách của Hugging Face</a>.</li><li data-i18n-html="t20">Mua và khôi phục gói Kinora Pro qua App Store hoặc Google Play. Apple/Google xử lý thanh toán; chúng tôi không nhận thông tin thẻ.</li></ul>
         </section>
 
         <section>
-            <h2 data-i18n-html="t19">Liên Hệ</h2>
-            <div class="contact-info"><p data-i18n-html="t17"><strong>🐙 GitHub:</strong> <a href="https://github.com/imsuunc/imsuunc.github.io/issues" style="color:#8b9cff">GitHub Issues</a></p><p data-i18n-html="t18"><strong>📞 Trang hỗ trợ:</strong> <a href="support.html">Xem trang hỗ trợ</a></p></div>
+            <h2 data-i18n-html="t23">6. Trẻ em, xoá dữ liệu và thay đổi</h2>
+            <p data-i18n-html="t22">Ứng dụng không hướng tới trẻ em dưới 13 tuổi và không chủ đích thu thập dữ liệu cá nhân của trẻ em. Xoá Ứng dụng sẽ xoá dữ liệu Ứng dụng lưu trên máy (bản sao lưu và file bạn đã xuất không bị ảnh hưởng). Để yêu cầu xoá dữ liệu phân tích, hãy liên hệ qua GitHub bên dưới. Thay đổi của chính sách này sẽ được đăng tại trang này.</p>
+        </section>
+
+        <section>
+            <h2 data-i18n-html="t26">Liên Hệ</h2>
+            <div class="contact-info"><p data-i18n-html="t24"><strong>🐙 GitHub:</strong> <a href="https://github.com/imsuunc/imsuunc.github.io/issues" style="color:#8b9cff">GitHub Issues</a></p><p data-i18n-html="t25"><strong>📞 Trang hỗ trợ:</strong> <a href="support.html">Xem trang hỗ trợ</a></p></div>
         </section>
         <footer>
             <p>&copy; 2026. All rights reserved.</p>
-            <p data-i18n-html="t21">Cập nhật lần cuối: 13/12/2026</p>
+            <p data-i18n-html="t28">Cập nhật lần cuối: 13/12/2026</p>
         </footer>
     </div>
 
@@ -247,16 +271,16 @@
                         "en": "Kinora Studio - Video Editor"
             },
             "t3": {
-                        "vi": "Kinora Studio (\"Ứng dụng\") không cần tài khoản, không hiển thị quảng cáo, không dùng công cụ phân tích hay theo dõi. Chúng tôi không thu thập dữ liệu cá nhân của bạn.",
-                        "en": "Kinora Studio (the \"App\") needs no account, shows no ads and uses no analytics or tracking tools. We do not collect your personal data."
+                        "vi": "Kinora Studio (\"Ứng dụng\") không cần tài khoản, không hiển thị quảng cáo và không bán dữ liệu của bạn. Ứng dụng dùng Google Analytics for Firebase để thống kê cách sử dụng (xem mục 4).",
+                        "en": "Kinora Studio (the \"App\") needs no account, shows no ads and does not sell your data. It uses Google Analytics for Firebase to measure how the App is used (see section 4)."
             },
             "t4": {
                         "vi": "1. Tóm tắt",
                         "en": "1. Summary"
             },
             "t5": {
-                        "vi": "Nội dung bạn nhập vào và các project được lưu và xử lý ngay trên máy, kể cả các công cụ AI. Chúng không được gửi lên máy chủ của chúng tôi. Nội dung chỉ rời khỏi máy khi bạn chủ động chia sẻ hoặc lưu sang dịch vụ khác.",
-                        "en": "The media you import and your projects are stored and processed on your device, including the AI tools. They are not sent to our servers. Content leaves your device only when you share it or save it to another service."
+                        "vi": "Nội dung bạn nhập vào và các project được lưu và xử lý ngay trên máy, kể cả các công cụ AI. Chúng không được gửi lên máy chủ của chúng tôi hay tới Firebase Analytics. Nội dung chỉ rời khỏi máy khi bạn chủ động chia sẻ hoặc lưu sang dịch vụ khác.",
+                        "en": "The media you import and your projects are stored and processed on your device, including the AI tools. They are not sent to our servers or to Firebase Analytics. Content leaves your device only when you share it or save it to another service."
             },
             "t6": {
                         "vi": "Bản sao lưu thiết bị của Apple hoặc Google (nếu bạn bật) có thể bao gồm dữ liệu của Ứng dụng.",
@@ -283,34 +307,62 @@
                         "en": "3. Permissions"
             },
             "t12": {
+                        "vi": "Ứng dụng dùng Google Analytics for Firebase, dịch vụ của Google, trên iOS và Android để hiểu tính năng nào được dùng và cải thiện Ứng dụng. Dữ liệu được gửi tới Google có thể gồm:",
+                        "en": "The App uses Google Analytics for Firebase, a Google service, on iOS and Android to understand which features are used and to improve the App. Data sent to Google may include:"
+            },
+            "t13": {
+                        "vi": "Mã định danh ngẫu nhiên của bản cài đặt; trên Android có thể gồm ID quảng cáo nếu cài đặt thiết bị cho phép.",
+                        "en": "A random app-instance identifier; on Android this may include the advertising ID if your device settings allow it."
+            },
+            "t14": {
+                        "vi": "Sự kiện sử dụng như mở ứng dụng, phiên làm việc, màn hình, thao tác và giao dịch mua trong ứng dụng.",
+                        "en": "Usage events such as app opens, sessions, screens, actions and in-app purchases."
+            },
+            "t15": {
+                        "vi": "Mẫu máy, phiên bản hệ điều hành, phiên bản ứng dụng, ngôn ngữ và vị trí gần đúng (quốc gia, khu vực) suy ra từ địa chỉ IP.",
+                        "en": "Device model, OS version, app version, language and approximate location (country, region) derived from the IP address."
+            },
+            "t16": {
+                        "vi": "Dữ liệu này không gồm video, ảnh, âm thanh hay nội dung project của bạn. Google xử lý và lưu giữ theo <a href=\"https://firebase.google.com/support/privacy\" style=\"color:#8b9cff\">chính sách quyền riêng tư của Firebase</a> và <a href=\"https://policies.google.com/privacy\" style=\"color:#8b9cff\">Chính sách quyền riêng tư của Google</a>.",
+                        "en": "It never includes your videos, photos, audio or project content. Google processes and keeps it under the <a href=\"https://firebase.google.com/support/privacy\" style=\"color:#8b9cff\">Firebase privacy terms</a> and the <a href=\"https://policies.google.com/privacy\" style=\"color:#8b9cff\">Google Privacy Policy</a>."
+            },
+            "t17": {
+                        "vi": "4. Phân tích sử dụng (Firebase Analytics)",
+                        "en": "4. Usage analytics (Firebase Analytics)"
+            },
+            "t18": {
+                        "vi": "Gửi dữ liệu phân tích tới Firebase Analytics như mô tả ở mục 4.",
+                        "en": "Sending analytics data to Firebase Analytics as described in section 4."
+            },
+            "t19": {
                         "vi": "Tải model AI từ Hugging Face khi bạn yêu cầu. Máy chủ của họ nhận thông tin kỹ thuật thông thường như địa chỉ IP, theo <a href=\"https://huggingface.co/privacy\" style=\"color:#8b9cff\">chính sách của Hugging Face</a>.",
                         "en": "Downloading AI models from Hugging Face when you ask. Their servers receive usual technical data such as your IP address, under the <a href=\"https://huggingface.co/privacy\" style=\"color:#8b9cff\">Hugging Face privacy policy</a>."
             },
-            "t13": {
+            "t20": {
                         "vi": "Mua và khôi phục gói Kinora Pro qua App Store hoặc Google Play. Apple/Google xử lý thanh toán; chúng tôi không nhận thông tin thẻ.",
                         "en": "Buying and restoring Kinora Pro through the App Store or Google Play. Apple/Google process payments; we never receive card details."
             },
-            "t14": {
-                        "vi": "4. Kết nối mạng",
-                        "en": "4. Network use"
+            "t21": {
+                        "vi": "5. Kết nối mạng",
+                        "en": "5. Network use"
             },
-            "t15": {
-                        "vi": "Ứng dụng không chủ đích thu thập dữ liệu của bất kỳ ai, gồm cả trẻ em. Xoá Ứng dụng sẽ xoá dữ liệu Ứng dụng lưu trên máy (bản sao lưu và file bạn đã xuất không bị ảnh hưởng). Thay đổi của chính sách này sẽ được đăng tại trang này.",
-                        "en": "The App does not knowingly collect data from anyone, including children. Deleting the App removes its data from your device (backups and files you exported are not affected). Changes to this policy are posted on this page."
+            "t22": {
+                        "vi": "Ứng dụng không hướng tới trẻ em dưới 13 tuổi và không chủ đích thu thập dữ liệu cá nhân của trẻ em. Xoá Ứng dụng sẽ xoá dữ liệu Ứng dụng lưu trên máy (bản sao lưu và file bạn đã xuất không bị ảnh hưởng). Để yêu cầu xoá dữ liệu phân tích, hãy liên hệ qua GitHub bên dưới. Thay đổi của chính sách này sẽ được đăng tại trang này.",
+                        "en": "The App is not directed at children under 13 and does not knowingly collect their personal data. Deleting the App removes its data from your device (backups and files you exported are not affected). To request deletion of analytics data, contact us through the GitHub link below. Changes to this policy are posted on this page."
             },
-            "t16": {
-                        "vi": "5. Trẻ em, xoá dữ liệu và thay đổi",
-                        "en": "5. Children, deletion and changes"
+            "t23": {
+                        "vi": "6. Trẻ em, xoá dữ liệu và thay đổi",
+                        "en": "6. Children, deletion and changes"
             },
-            "t17": {
+            "t24": {
                         "vi": "<strong>🐙 GitHub:</strong> <a href=\"https://github.com/imsuunc/imsuunc.github.io/issues\" style=\"color:#8b9cff\">GitHub Issues</a>",
                         "en": "<strong>🐙 GitHub:</strong> <a href=\"https://github.com/imsuunc/imsuunc.github.io/issues\" style=\"color:#8b9cff\">GitHub Issues</a>"
             },
-            "t18": {
+            "t25": {
                         "vi": "<strong>📞 Trang hỗ trợ:</strong> <a href=\"support.html\">Xem trang hỗ trợ</a>",
                         "en": "<strong>📞 Support page:</strong> <a href=\"support.html\">View support page</a>"
             },
-            "t19": {
+            "t26": {
                         "vi": "Liên Hệ",
                         "en": "Contact"
             },
@@ -318,7 +370,7 @@
                         "vi": "Chính Sách Quyền Riêng Tư - Kinora Studio",
                         "en": "Privacy Policy - Kinora Studio"
             },
-            "t21": {
+            "t28": {
                         "vi": "Cập nhật lần cuối: 13/12/2026",
                         "en": "Last updated: Dec 13, 2026"
             }
