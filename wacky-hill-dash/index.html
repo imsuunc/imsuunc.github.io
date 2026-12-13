@@ -179,6 +179,23 @@
                 text-align: center;
             }
         }
+        .store-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 16px;
+            margin: 20px 0;
+        }
+
+        .store-row img {
+            height: 40px;
+            display: block;
+        }
+
+        .store-row img.play-badge {
+            height: 59px;
+            margin: -9.5px -10px;
+        }
     </style>
 </head>
 <body>
@@ -201,7 +218,10 @@
         <section>
             <h2 data-i18n="about_h2">About the Game</h2>
             <p data-i18n-html="about_p"><strong>Wacky Hill Dash</strong> is a fun hill-climb driving game: use gas and brake to keep your balance over bumpy slopes, grab coins and gems, and dodge springs, rolling rocks, birds, sinkholes, lightning and falling power lines. When the fuel runs out the run is over — go as far as you can, then spend your coins on engine, fuel tank, tires, brakes, suspension, magnet and bounty upgrades. Progress is saved right on your device — no account needed.</p>
-            <div data-i18n="coming_soon_badge" class="coming-soon">🚀 Coming soon on the App Store &amp; Google Play</div>
+            <div class="store-row">
+                <a href="https://play.google.com/store/apps/details?id=com.ics.wackyhilldash" target="_blank" rel="noopener"><img class="play-badge" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play"></a>
+                <div data-i18n="coming_soon_badge" class="coming-soon">🚀 Coming soon on the App Store</div>
+            </div>
         </section>
         <section>
             <h2 data-i18n="features_h2">Key Features</h2>
@@ -274,7 +294,7 @@
             nav_privacy: { vi: "🔒 Quyền Riêng Tư", en: "🔒 Privacy" },
             nav_terms: { vi: "📋 Điều Khoản", en: "📋 Terms" },
             about_p: { vi: "<strong>Wacky Hill Dash</strong> là trò chơi lái xe vượt đồi dốc vui nhộn: giữ ga và phanh để giữ thăng bằng trên những con dốc gập ghềnh, nhặt xu và đá quý, tránh bẫy lò xo, đá lăn, chim, hố sụt, sét và dây điện rơi. Hết nhiên liệu là kết thúc chuyến đi — hãy đi xa nhất có thể, rồi dùng xu để nâng cấp động cơ, bình xăng, lốp, phanh, giảm xóc, nam châm và tiền thưởng. Tiến trình được lưu ngay trên máy — không cần tài khoản.", en: "<strong>Wacky Hill Dash</strong> is a fun hill-climb driving game: use gas and brake to keep your balance over bumpy slopes, grab coins and gems, and dodge springs, rolling rocks, birds, sinkholes, lightning and falling power lines. When the fuel runs out the run is over — go as far as you can, then spend your coins on engine, fuel tank, tires, brakes, suspension, magnet and bounty upgrades. Progress is saved right on your device — no account needed." },
-            coming_soon_badge: { vi: "🚀 Sắp ra mắt trên App Store & Google Play", en: "🚀 Coming soon on the App Store & Google Play" },
+            coming_soon_badge: { vi: "🚀 Sắp ra mắt trên App Store", en: "🚀 Coming soon on the App Store" },
             about_h2: { vi: "Về Trò Chơi", en: "About the Game" },
             feature1_title: { vi: "🚙 3 Loại Xe", en: "🚙 3 Vehicles" },
             feature1_desc: { vi: "Jeep, Truck và Buggy — mỗi xe có tốc độ, độ bám và độ nảy riêng", en: "Jeep, Truck and Buggy — each with its own speed, grip and bounce" },

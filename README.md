@@ -18,7 +18,8 @@ Xin chào! Tôi là một nhà phát triển ứng dụng độc lập, tập tr
 ### 🌙 Lịch Vạn Niên – Lịch Âm Tử Vi
 Ứng dụng xem lịch âm dương chuẩn Việt, tra cứu ngày tốt – xấu, giờ hoàng đạo, văn khấn truyền thống.
 
-👉 App Store:  [Lịch Vạn Niên](https://apps.apple.com/vn/app/id6755689329)
+👉 App Store:  [Lịch Vạn Niên](https://apps.apple.com/vn/app/id6755689329)  
+👉 Google Play: https://play.google.com/store/apps/details?id=com.ics.calendar
 
 📄 Trang quan trọng:
 - [Trang ứng dụng](https://imsuunc.github.io/lich-van-nien/)
@@ -39,7 +40,10 @@ Dựng phim trên timeline nhiều track: cắt ghép, chỉnh màu, chuyển đ
 - [Điều khoản sử dụng](https://imsuunc.github.io/kinora/terms.html)
 
 ### 🎬 Vivis - Chỉnh Sửa Video & Slideshow
-Dựng video, ghép ảnh thành slideshow ngay trên điện thoại: cắt ghép, hiệu ứng chuyển cảnh, sticker động, chữ đẹp, xuất video chất lượng cao. (Sắp ra mắt trên App Store & Google Play)
+Dựng video, ghép ảnh thành slideshow ngay trên điện thoại: cắt ghép, hiệu ứng chuyển cảnh, sticker động, chữ đẹp, xuất video chất lượng cao.
+
+👉 App Store: https://apps.apple.com/vn/app/vivis-video-slideshow/id6787610960  
+👉 Google Play: https://play.google.com/store/apps/details?id=com.ics.vivis
 
 📄 Trang quan trọng:
 - [Trang chủ](https://imsuunc.github.io/vivis/)
